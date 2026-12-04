@@ -55,7 +55,9 @@ window.SAIFF_DATA = {
     { tier: "Gold Sponsors",     items: ["協賛企業ロゴ＜仮＞", "協賛企業ロゴ＜仮＞"] },
     { tier: "Silver Sponsors",   items: ["協賛企業ロゴ＜仮＞", "協賛企業ロゴ＜仮＞", "協賛企業ロゴ＜仮＞"] },
     */
-    { tier: "Sponsors", items: [{ name: "AI駆動開発勉強会 札幌支部", img: "assets/img/aiddsapporo-480.png" }] }
+    { tier: "Sponsors", items: [{ name: "AI駆動開発勉強会 札幌支部", img: "assets/img/aiddsapporo-480.png" }] },
+    // 文字だけのクレジット（ロゴなし）。{ credit: 肩書き, name: 名義 } で太字の1行として表示される
+    { credit: "後援", name: "札幌市" }
     /*
     { tier: "Creator Invitation Sponsors", items: ["協賛企業ロゴ＜仮＞"] },
     { tier: "Support / 後援・協力", items: ["後援団体ロゴ＜仮＞", "後援団体ロゴ＜仮＞", "協力団体ロゴ＜仮＞"] }

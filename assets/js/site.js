@@ -228,6 +228,13 @@
     $$('[data-component="sponsors"]').forEach(function (box) {
       box.textContent = "";
       (D.sponsors || []).forEach(function (tier) {
+        if (tier.credit) {  // 文字だけのクレジット（例：後援 札幌市）
+          box.appendChild(h("p", { class: "credit-line" }, [
+            h("span", { class: "credit-line__role", text: t(tier.credit) }),
+            h("strong", { class: "credit-line__name", text: t(tier.name) })
+          ]));
+          return;
+        }
         box.appendChild(h("p", { class: "tier", text: t(tier.tier) }));
         // 枠の大きさはティア名で決める（順番に依存しない）。少数のときは中央寄せ
         var big = /platinum/i.test(tier.tier), mid = /gold/i.test(tier.tier), n = tier.items.length;

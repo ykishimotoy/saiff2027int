@@ -572,6 +572,10 @@ dialog.modal::backdrop { background: rgba(5, 3, 3, .85); backdrop-filter: blur(4
 .logo__name { font-size: .72rem; letter-spacing: .06em; line-height: 1.4; text-align: center; }
 a.logo:hover { border-color: var(--color-gold); }
 .tier { font-family: var(--font-display); font-style: italic; text-align: center; color: var(--color-gold); letter-spacing: .24em; margin: 40px 0 16px; font-size: .95rem; }
+/* 文字だけのクレジット（後援など）。肩書きは金、名義は太字で大きく */
+.credit-line { display: flex; align-items: baseline; justify-content: center; gap: .9em; margin: 48px 0 0; font-family: var(--font-sans); line-height: 1.4; }
+.credit-line__role { font-size: 1rem; font-weight: 700; letter-spacing: .3em; color: var(--color-gold); }
+.credit-line__name { font-size: clamp(1.6rem, 3.4vw, 2.1rem); font-weight: 700; letter-spacing: .14em; color: var(--color-text); }
 
 /* 数字 */
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line-gold); }
