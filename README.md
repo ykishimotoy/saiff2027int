@@ -77,7 +77,7 @@ partial 内では `{{page}}`（ページID）と、行単位のブロック `{{#
 | 設定 | 内容 |
 |---|---|
 | `phase` | **手動フェーズフラグ**（0 ティザー／1 応募受付／2 チケット販売／3 会期中／4 アーカイブ）。Hero主CTA・カウントダウン対象・ナビ・各LPの表示ブロック・公開ページが一括で切り替わる。現在 **2** |
-| `ticketSale` | チケット販売状態。`"off"`（販売前：「先行販売の通知を受け取る」）／`"presale"`（先行販売＝CAMPFIRE：「チケット先行販売」）／`"general"`（一般販売＝teket：「チケットを買う」）。常時CTA・/tickets の購入導線が一括で切り替わる。現在 **presale** |
+| `ticketSale` | チケット販売状態。`"off"`（販売前：「先行販売の通知を受け取る」）／`"presale"`（先行販売＝CAMPFIRE：「チケット先行販売／CAMPFIREで受付中」。ヘッダー・固定CTAバー・各ページの販売ボタンがすべて CAMPFIRE `ext.crowdfunding` へ直行。2026-12-06 解禁）／`"general"`（一般販売＝teket：「チケットを買う」）。常時CTA・/tickets の購入導線が一括で切り替わる。現在 **presale** |
 | `submissions` | 応募受付状態（フェーズと独立）。`"soon"`（受付開始前：応募ボタンはグレーアウトし「12月受付開始予定」。12月の受付開始まで）／`"open"`（受付中：ボタンが FilmFreeway へ直行）／`"closed"`（締切後）。HTML側は `data-submit="soon|on|off"`。現在 **soon**。各HTMLの `<html data-submit>` も揃える（JS無効時用） |
 | `selectionScreening` | セレクション上映（二次選考通過作品の SCARTS スタジオ／コート無料上映）の掲載フラグ。上映は確定したため `true`（2026-10-12）。各HTMLの `<html data-selection="on">` と揃えてある。HTML側は `data-selection="on"`（掲載時に出す）／`"off"`（非掲載のときだけ出す） |
 | `dates` | 開催日（確定・カウントダウンは劇場開場 11:30）、応募締切（確定：2027-03-31 23:59 JST）、クラファン終了（2027-01-31） |
@@ -98,7 +98,7 @@ HTML側の仕組み：`data-show="1 2"` を付けた要素は、そのフェー�
 ### 運用スケジュールと切替（`saiff-site-fix-requirements-v2.md` §11）
 | 時期 | 作業 |
 |---|---|
-| 12月〜 | CAMPFIRE 開始。`ext.crowdfunding` を実URLに。支援が入るたびに `supporters.js` に追記。（セレクション上映は確定済みのため切替不要） |
+| 12月〜 | CAMPFIRE 開始（2026-12-06 `ext.crowdfunding` に実URLを設定済み）。支援が入るたびに `supporters.js` に追記。（セレクション上映は確定済みのため切替不要） |
 | 11月前半 | 公式サイト公開。`data.js` news 第1報の date を確定。FilmFreeway 申請 |
 | 12月 | 作品応募の受付開始（FilmFreeway 承認後）→ `ext.submit` を実URLに、`submissions:"open"` ＋各HTMLの `data-submit="on"` |
 | 12月 | teket 公開 → `ext.tickets` を実URLに、`ticketSale:"general"` ＋各HTMLの `data-tickets="general"`。sponsors の実績欄コメントを外す |

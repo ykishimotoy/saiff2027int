@@ -45,6 +45,11 @@
   "ja": "チケット先行販売<span class=\"soon-tag\">12月開始予定</span>"
  },
  {
+  "id": "s0917",
+  "ctx": "index.html <a>",
+  "ja": "チケット先行販売<span class=\"soon-tag\">CAMPFIREで受付中</span>"
+ },
+ {
   "id": "s0010",
   "ctx": "index.html <a>",
   "ja": "チケットを買う"
@@ -2118,11 +2123,6 @@
   "id": "s0423",
   "ctx": "tickets.html <dd>",
   "ja": "劇場入場 1,000円（指定席）"
- },
- {
-  "id": "s0424",
-  "ctx": "tickets.html <a>",
-  "ja": "クラウドファンディングへ<span class=\"soon-tag\">12月開始予定</span>"
  },
  {
   "id": "s0425",
@@ -4388,6 +4388,16 @@
   "id": "s0871",
   "ctx": "assets/js/data.js",
   "ja": "AI駆動開発勉強会 札幌支部"
+ },
+ {
+  "id": "s0918",
+  "ctx": "assets/js/data.js",
+  "ja": "後援"
+ },
+ {
+  "id": "s0919",
+  "ctx": "assets/js/data.js",
+  "ja": "札幌市"
  },
  {
   "id": "s0872",

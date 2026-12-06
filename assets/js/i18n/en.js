@@ -15,6 +15,8 @@ window.SAIFF_I18N = {
  "2027年5月4日、札幌文化芸術劇場 hitaru／SCARTS にて第1回を開催します。作品応募は12月から FilmFreeway で受け付けます（応募料は$10）。チケットの先行支援は12月から CAMPFIRE で受け付けます。": "The first edition will be held on May 4, 2027 at Sapporo Cultural Arts Theater hitaru / SCARTS. Film entries will be accepted on FilmFreeway from December (entry fee $10). Early ticket support opens in December on CAMPFIRE.",
  "スポンサー募集へ": "Become a sponsor",
  "AI駆動開発勉強会 札幌支部": "AI-Driven Development Study Group, Sapporo Chapter",
+ "後援": "Endorsed by",
+ "札幌市": "City of Sapporo",
  "準備中": "Coming soon",
  " の写真（プレースホルダー）": " photo (placeholder)",
  "ポートレート写真\n3:4＜プレースホルダー＞": "Portrait photo\n3:4 ＜placeholder＞",

@@ -15,7 +15,7 @@ window.SAIFF = {
 
   /* チケット販売状態（手動で切り替える）
      "off"     … 販売前。/tickets の購入ボタンが「発売情報は X で」になる
-     "presale" … 先行支援（CAMPFIRE・2026/12〜2027/1）。常時CTAは「チケット先行販売」
+     "presale" … 先行支援（CAMPFIRE・2026/12〜2027/1）。常時CTAは「チケット先行販売／CAMPFIREで受付中」で、全ページから CAMPFIRE（ext.crowdfunding）へ直行する
      "general" … 一般販売（teket・12月〜）。常時CTAは「チケットを買う」
      HTML側は data-sale="off|presale|general"（空白区切りで複数指定可） */
   ticketSale: "presale",
@@ -47,7 +47,7 @@ window.SAIFF = {
   ext: {
     submit:       "",                                   // 作品応募（FilmFreeway）。URL未確定のため空＝ボタンは押せない状態。承認後に実URLを入れると有効化される
     discord:      "https://discord.gg/Ve2tQeN7cw",       // クリエイター向け Discord 招待（確定）
-    crowdfunding: "",                                   // 先行支援（CAMPFIRE プロジェクトページ。2026/12〜2027/1）。URL未確定のため空＝ボタンは押せない状態
+    crowdfunding: "https://camp-fire.jp/projects/989102/view", // 先行支援（CAMPFIRE プロジェクトページ。2026/12〜2027/1）。確定（2026-12-06 公開）
     tickets:      "",                                   // 一般販売（teket イベントページ。12月公開）。URL未確定のため空＝ボタンは押せない状態
     // ニュースレター（メール配信）・通知フォームは廃止（2026-10-12）。最新情報は X（ext.x）と Discord（ext.discord）に送客する
     // 協賛の問い合わせはフォーム・面談予約ではなく mailto:info@sugoiai.org（sponsors.html と partials/cta-bar.html に直書き。data-ext は使わない）
