@@ -13,9 +13,11 @@ window.SAIFF_SUPPORTERS = {
   tiers: { founding: "Founding Supporter", premium: "Premium Supporter" },
   list: [
     { no: 1, name: "", tier: "" },
-    { no: 2, name: "赤獅子屋", tier: "" },
-    { no: 3, name: "茶トラ-Brown tiger cat music-", tier: "premium" },
-    { no: 4, name: "JACKPOT031", tier: "premium" },
+    { no: 2, name: "茶トラ-Brown tiger cat music-", tier: "premium" },
+    { no: 3, name: "JACKPOT031", tier: "premium" },
+    { no: 4, name: "赤獅子屋", tier: "" },
+    { no: 5, name: "LUCY", tier: "" },
+    { no: 6, name: "岸本晃平", tier: "" },
     /* 例（CAMPFIRE 開始後、支援の確定順に追記する）
     { no: 1, name: "表記名", tier: "founding" },
     { no: 2, name: "表記名", tier: "premium" },
