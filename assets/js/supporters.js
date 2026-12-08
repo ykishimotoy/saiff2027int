@@ -4,13 +4,18 @@
    - 公式サイト公開時から掲載し、少なくとも開催後1年間（2028年5月まで）は維持する
    - 支援が入るたびに list に1行追加するだけでよい（並びは no の昇順で自動ソート）
    - tier: "founding"（ファウンディングサポーター・5万円）／"premium"（プレミアムサポーター・1万円）／""（その他のコース）
-   - name: 支援者が指定した表記名。非公開希望は "" にする（「（表記名なし）」と表示）か、行ごと載せない
+   - ファウンディング枠・プレミアム枠の表は、種火ナンバーとは別に枠ごとに上から No.001, No.002… と自動で振る（種火ナンバーの若い順）。全支援者の表だけが種火ナンバー
+   - name: 支援者が指定した表記名。非公開希望は "" にする（「Anonymous Ember」と控えめに表示）。言語版でも翻訳せず、そのまま表示するか、行ごと載せない
    - updated: 最終更新日（supporters.html に表示）
    ========================================================================== */
 window.SAIFF_SUPPORTERS = {
-  updated: "2026-10-04",
+  updated: "2026-12-08",
   tiers: { founding: "Founding Supporter", premium: "Premium Supporter" },
   list: [
+    { no: 1, name: "", tier: "" },
+    { no: 2, name: "赤獅子屋", tier: "" },
+    { no: 3, name: "茶トラ-Brown tiger cat music-", tier: "premium" },
+    { no: 4, name: "JACKPOT031", tier: "premium" },
     /* 例（CAMPFIRE 開始後、支援の確定順に追記する）
     { no: 1, name: "表記名", tier: "founding" },
     { no: 2, name: "表記名", tier: "premium" },

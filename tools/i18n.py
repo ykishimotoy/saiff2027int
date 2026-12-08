@@ -213,7 +213,7 @@ def walk_units(node, page, units):
 
 
 # ---------------------------------------------------------------- JS 文字列
-JS_FILES = ["assets/js/data.js", "assets/js/site.js", "assets/js/supporters.js"]
+JS_FILES = ["assets/js/data.js", "assets/js/site.js"]  # supporters.js は対象外：支援者の表記名は翻訳しない
 JS_SKIP = {"0 ティザー", "1 応募受付", "2 チケット販売", "3 会期中", "4 アーカイブ", "解除"}  # 開発用プレビューバー
 
 

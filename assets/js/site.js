@@ -208,15 +208,18 @@
       var empty = box.getAttribute("data-empty") || "準備中";
       box.textContent = "";
       if (!list.length) { box.appendChild(h("p", { class: "muted small", style: "text-align:center", text: empty })); return; }
-      var ul = h("ul", { class: "supporters" + (tier ? " supporters--featured" : "") });
-      list.forEach(function (s) {
-        var li = h("li", {}, [
-          h("span", { class: "no", text: "No." + String(s.no).padStart(3, "0") }),
-          h("span", { class: "name", text: s.name || t("（表記名なし）") })
-        ]);
-        if (!tier && s.tier && SUP.tiers && SUP.tiers[s.tier]) li.appendChild(h("span", { class: "tier-tag", text: SUP.tiers[s.tier] }));
-        ul.appendChild(li);
+      // 種火ナンバーの名簿（表組み。PC3列／タブレット2列／スマホ1列）。全支援者もコース別も同じ体裁
+      // 表記名は支援者の指定どおりに出す（言語版でも翻訳しない＝t() を通さない）。表記名なしは「Anonymous Ember」（全言語共通・控えめな体裁）。コース名は出さない
+      var ul = h("ul", { class: "ember-ledger" });
+      // コース別の枠（ファウンディング／プレミアム）は種火ナンバーとは別に、枠ごとに掲載順（種火ナンバーの若い順）で No.001 から振る
+      list.forEach(function (s, i) {
+        ul.appendChild(h("li", {}, [
+          h("span", { class: "no", text: "No." + String(tier ? i + 1 : s.no).padStart(3, "0") }),
+          s.name ? h("span", { class: "name", text: s.name }) : h("span", { class: "name name--anon", lang: "en", text: "Anonymous Ember" })
+        ]));
       });
+      // 最終行の空きマス（罫線を揃える用）。列数に応じた出し分けは CSS 側
+      if (list.length > 1) for (var pad = 0; pad < 2; pad++) ul.appendChild(h("li", { class: "is-blank", "aria-hidden": "true" }));
       box.appendChild(ul);
     });
     $$("[data-supporters-count]").forEach(function (el) { el.textContent = String(all.length); });
