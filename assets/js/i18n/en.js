@@ -24,7 +24,6 @@ window.SAIFF_I18N = {
  "プログラム": "Program",
  "応募": "Enter",
  "詳しく見る": "Learn more",
- "（表記名なし）": "(no display name)",
  "予告編（プレースホルダー）": "Trailer (placeholder)",
  "予告編の埋め込み位置（lite-embedで遅延ロード）\n16:9＜プレースホルダー＞": "Trailer embed position (lazy-loaded with lite-embed)\n16:9 ＜placeholder＞"
 };

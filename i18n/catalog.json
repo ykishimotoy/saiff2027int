@@ -605,14 +605,14 @@
   "ja": "札幌国際AI映画祭実行委員会<br>札幌すごいAI会"
  },
  {
-  "id": "s0120",
+  "id": "s0918",
   "ctx": "index.html <dt>",
-  "ja": "後援・協力"
+  "ja": "後援"
  },
  {
-  "id": "s0121",
+  "id": "s0919",
   "ctx": "index.html <dd>",
-  "ja": "<span class=\"tbd\">＜仮・調整中＞</span>"
+  "ja": "札幌市"
  },
  {
   "id": "s0122",
@@ -4390,16 +4390,6 @@
   "ja": "AI駆動開発勉強会 札幌支部"
  },
  {
-  "id": "s0918",
-  "ctx": "assets/js/data.js",
-  "ja": "後援"
- },
- {
-  "id": "s0919",
-  "ctx": "assets/js/data.js",
-  "ja": "札幌市"
- },
- {
   "id": "s0872",
   "ctx": "assets/js/site.js",
   "ja": "準備中"
@@ -4433,11 +4423,6 @@
   "id": "s0878",
   "ctx": "assets/js/site.js",
   "ja": "詳しく見る"
- },
- {
-  "id": "s0879",
-  "ctx": "assets/js/site.js",
-  "ja": "（表記名なし）"
  },
  {
   "id": "s0880",

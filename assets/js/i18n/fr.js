@@ -24,7 +24,6 @@ window.SAIFF_I18N = {
  "プログラム": "Programme",
  "応募": "Candidater",
  "詳しく見る": "En savoir plus",
- "（表記名なし）": "(sans nom affiché)",
  "予告編（プレースホルダー）": "Bande-annonce (espace réservé)",
  "予告編の埋め込み位置（lite-embedで遅延ロード）\n16:9＜プレースホルダー＞": "Emplacement de la bande-annonce (chargement différé via lite-embed)\n16:9 ＜espace réservé＞"
 };
