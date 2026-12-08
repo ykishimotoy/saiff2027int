@@ -18,6 +18,7 @@ window.SAIFF_SUPPORTERS = {
     { no: 4, name: "赤獅子屋", tier: "" },
     { no: 5, name: "LUCY", tier: "" },
     { no: 6, name: "岸本晃平", tier: "" },
+    { no: 7, name: "大豆計画", tier: "" },
     /* 例（CAMPFIRE 開始後、支援の確定順に追記する）
     { no: 1, name: "表記名", tier: "founding" },
     { no: 2, name: "表記名", tier: "premium" },
