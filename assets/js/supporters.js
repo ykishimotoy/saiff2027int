@@ -9,7 +9,7 @@
    - updated: 最終更新日（supporters.html に表示）
    ========================================================================== */
 window.SAIFF_SUPPORTERS = {
-  updated: "2026-12-08",
+  updated: "2026-12-09",
   tiers: { founding: "Founding Supporter", premium: "Premium Supporter" },
   list: [
     { no: 1, name: "", tier: "" },
@@ -21,6 +21,7 @@ window.SAIFF_SUPPORTERS = {
     { no: 7, name: "大豆計画", tier: "" },
     { no: 8, name: "SHAINA", tier: "" },
     { no: 9, name: "YAMATO珍味", tier: "" },
+    { no: 10, name: "ぼんじこ", tier: "premium" },
     /* 例（CAMPFIRE 開始後、支援の確定順に追記する）
     { no: 1, name: "表記名", tier: "founding" },
     { no: 2, name: "表記名", tier: "premium" },
