@@ -22,6 +22,8 @@ window.SAIFF_SUPPORTERS = {
     { no: 8, name: "SHAINA", tier: "" },
     { no: 9, name: "YAMATO珍味", tier: "" },
     { no: 10, name: "ぼんじこ", tier: "premium" },
+    { no: 11, name: "雨雲(Amagumo)806", tier: "" },
+    { no: 12, name: "雨雲(Amagumo)806", tier: "" },
     /* 例（CAMPFIRE 開始後、支援の確定順に追記する）
     { no: 1, name: "表記名", tier: "founding" },
     { no: 2, name: "表記名", tier: "premium" },
