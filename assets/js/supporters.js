@@ -27,6 +27,7 @@ window.SAIFF_SUPPORTERS = {
     { no: 13, name: "おのでらりな", tier: "" },
     { no: 14, name: "縁側猫", tier: "" },
     { no: 15, name: "AI様の下僕", tier: "founding" },
+    { no: 16, name: "妖精アーヤ", tier: "premium" },
     /* 例（CAMPFIRE 開始後、支援の確定順に追記する）
     { no: 1, name: "表記名", tier: "founding" },
     { no: 2, name: "表記名", tier: "premium" },
