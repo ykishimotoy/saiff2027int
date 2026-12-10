@@ -9,7 +9,7 @@
    - updated: 最終更新日（supporters.html に表示）
    ========================================================================== */
 window.SAIFF_SUPPORTERS = {
-  updated: "2026-12-10",
+  updated: "2026-12-11",
   tiers: { founding: "Founding Supporter", premium: "Premium Supporter" },
   list: [
     { no: 1, name: "", tier: "" },
@@ -28,6 +28,12 @@ window.SAIFF_SUPPORTERS = {
     { no: 14, name: "縁側猫", tier: "" },
     { no: 15, name: "AI様の下僕", tier: "founding" },
     { no: 16, name: "妖精アーヤ", tier: "premium" },
+    { no: 17, name: "", tier: "" },
+    { no: 18, name: "Roco", tier: "premium" },
+    { no: 19, name: "かぶぬし", tier: "" },
+    { no: 20, name: "440(yoshio)", tier: "" },
+    { no: 21, name: "アユネオ", tier: "premium" },
+    { no: 22, name: "田代恵一", tier: "premium" },
     /* 例（CAMPFIRE 開始後、支援の確定順に追記する）
     { no: 1, name: "表記名", tier: "founding" },
     { no: 2, name: "表記名", tier: "premium" },
