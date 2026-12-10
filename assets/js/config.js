@@ -16,7 +16,7 @@ window.SAIFF = {
   /* チケット販売状態（手動で切り替える）
      "off"     … 販売前。/tickets の購入ボタンが「発売情報は X で」になる
      "presale" … 先行支援（CAMPFIRE・2026/12〜2027/1）。常時CTAは「チケット先行販売／CAMPFIREで受付中」で、全ページから CAMPFIRE（ext.crowdfunding）へ直行する
-     "general" … 一般販売（teket・12月〜）。常時CTAは「チケットを買う」
+     "general" … 一般販売（teket・2027年1月下旬〜）。常時CTAは「チケットを買う」
      HTML側は data-sale="off|presale|general"（空白区切りで複数指定可） */
   ticketSale: "presale",
 
@@ -24,7 +24,7 @@ window.SAIFF = {
      "soon"   … 受付開始前（12月の受付開始まで）。応募ボタンはグレーアウトし「12月受付開始予定」と表示
      "open"   … 受付中。応募ボタンが FilmFreeway（ext.submit）へ直行する。FilmFreeway 承認後に切り替える
      "closed" … 締切後（2027-03-31 以降）
-     HTML側は data-submit="soon|on|off"（open→on、closed→off） */
+     HTML側は data-submit="soon|on|off"（open→on、closed→off）。各HTMLの <html data-submit> は python3 build.py がこの値から書き換える */
   submissions: "soon",
 
   /* セレクション上映（二次選考通過作品の SCARTS での無料上映）の掲載フラグ
@@ -45,10 +45,10 @@ window.SAIFF = {
   /* ---- 外部サービス（CVはすべて外部。サイトは説得と送客に専念） ----
      HTML側は <a data-ext="キー"> と書く。URLはここで一元管理し、UTMも自動付与される */
   ext: {
-    submit:       "",                                   // 作品応募（FilmFreeway）。URL未確定のため空＝ボタンは押せない状態。承認後に実URLを入れると有効化される
+    submit:       "",                                   // ★作品応募（FilmFreeway）のリンク先はここ1か所。空＝ボタンは押せない状態。リスティング公開後に実URLを入れ、submissions を "open" にして python3 build.py → python3 tools/i18n.py build（README「FilmFreeway 公開時の差し替え手順」）
     discord:      "https://discord.gg/Ve2tQeN7cw",       // クリエイター向け Discord 招待（確定）
     crowdfunding: "https://camp-fire.jp/projects/989102/view", // 先行支援（CAMPFIRE プロジェクトページ。2026/12〜2027/1）。確定（2026-12-06 公開）
-    tickets:      "",                                   // 一般販売（teket イベントページ。12月公開）。URL未確定のため空＝ボタンは押せない状態
+    tickets:      "",                                   // 一般販売（teket イベントページ。2027年1月下旬から）。URL未確定のため空＝ボタンは押せない状態
     // ニュースレター（メール配信）・通知フォームは廃止（2026-10-12）。最新情報は X（ext.x）と Discord（ext.discord）に送客する
     // 協賛の問い合わせはフォーム・面談予約ではなく mailto:info@sugoiai.org（sponsors.html と partials/cta-bar.html に直書き。data-ext は使わない）
     // お問い合わせは全種別 mailto:info@sugoiai.org（外部フォームは使わない方針。about#contact・footer に直書き）

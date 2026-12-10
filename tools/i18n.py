@@ -19,6 +19,7 @@
 import json
 import re
 import sys
+import urllib.parse
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -191,7 +192,7 @@ def walk_units(node, page, units):
     """翻訳単位を集める。units: list of (kind, key, node, ctx)。kind: inner | text | attr"""
     if node.kind != "el":
         return
-    if node.tag in OPAQUE:
+    if node.tag in OPAQUE or node.get("translate") == "no":  # translate="no"：言語名の一覧など、訳さない塊
         return
     # 属性
     for k, v in node.attrs:
@@ -286,7 +287,76 @@ def collect():
                     add(norm(v), f"{page}.html {c}")
     for s, f in js_strings():
         add(s, f)
+    for s, f in mail_subjects():
+        add(s, f)
+    add(LANG_NOTE, "言語版のみ：フッター（全ページ）と submit 本文に入る「正文は日本語版」の注記。href=\"JA_PAGE\" はそのまま残す")
     return order, ctx
+
+
+# ---------------------------------------------------------------- 「正文は日本語版」の注記（言語版だけに入れる）
+# 日本語ページには出さない。言語版では、フッター（著作権表記の直前）と、<div data-lang-note></div> を置いた位置（submit 本文）に入る。
+# JA_PAGE は生成時に「同じページの日本語版」への相対パスに置き換わる
+LANG_NOTE = '本サイトの正文は<a href="JA_PAGE">日本語版</a>です。他の言語版は参考訳であり、表記の揺れや翻訳の誤りがある場合は、日本語版の内容が優先します。'
+
+
+def insert_lang_note(html, page, by_text, warnings, loc):
+    note = by_text.get(LANG_NOTE)
+    if not note:
+        warnings.append(f"[{loc}] {page}.html: 「正文は日本語版」の注記の訳がありません")
+        return html.replace("<div data-lang-note></div>", "")
+    note = note.replace('href="JA_PAGE"', f'href="../{page}.html" lang="ja" hreflang="ja"')
+    html = html.replace("<div data-lang-note></div>", f'<p class="notice" style="max-width:880px;margin-inline:auto">{note}</p>')
+    assert html.count('<p class="copyright">') == 1, f"{page}: フッターの copyright が見つかりません"
+    return html.replace('<p class="copyright">', f'<p class="small muted" style="margin-top:28px">{note}</p>\n    <p class="copyright">')
+
+
+# ---------------------------------------------------------------- mailto の件名
+MAILTO_SUBJECT = re.compile(r"(mailto:[^\"'?\s]+\?subject=)([^\"'&\s]+)")
+
+
+def mail_subjects():
+    """ルートの各ページにある mailto の件名（URLエンコードを解いた文字列）。翻訳対象として ja.json に載せる"""
+    found = []
+    for page in PAGES:
+        p = ROOT / f"{page}.html"
+        if not p.exists():
+            continue
+        for m in MAILTO_SUBJECT.finditer(p.read_text(encoding="utf-8")):
+            s = urllib.parse.unquote(m.group(2))
+            if JP.search(s):
+                found.append((s, f"{page}.html mailto subject（メールの件名。プレーンテキストで訳す）"))
+    return found
+
+
+def localize_mailto(html, by_text):
+    """mailto の件名を各言語の訳に差し替える（訳文側の href は日本語のままでよい。生成時にここで置き換える）"""
+    def sub(m):
+        t = by_text.get(urllib.parse.unquote(m.group(2)))
+        return m.group(1) + (urllib.parse.quote(t, safe="") if t else m.group(2))
+
+    return MAILTO_SUBJECT.sub(sub, html)
+
+
+def localize_lang_switcher(tree, page, loc):
+    """言語スイッチャー（details.lang）の静的リンクを言語版用に組み直す：相対パスを直し、現在の言語に aria-current を付ける"""
+    file = f"{page}.html"
+    for d in find_all(tree, "details"):
+        if d.get("class") != "lang":
+            continue
+        for ul in find_all(d, "ul"):
+            rows = [("ja", "ja", "日本語", "../" + file)] + [(l, LOCALES[l]["lang"], LOCALES[l]["label"], file if l == loc else f"../{l}/{file}") for l in LOCALES]
+            ul.children = []
+            for code, lang, label, href in rows:
+                attrs = [("href", href), ("lang", lang), ("hreflang", lang)]
+                if code == loc:
+                    attrs.append(("aria-current", "true"))
+                a = Node("el", "a", attrs)
+                a.children = [Node("text", text=label)]
+                li = Node("el", "li")
+                li.children = [a]
+                a.parent, li.parent = li, ul
+                ul.children += [Node("text", text="\n        "), li]
+            ul.children.append(Node("text", text="\n      "))
 
 
 def find_all(node, tag, acc=None):
@@ -434,7 +504,10 @@ def build_page(page, loc, by_text, ja_by_text, warnings):
             n.parent = s.parent
             s.parent.children.insert(s.parent.children.index(s), n)
             s.parent.children.insert(s.parent.children.index(s), Node("text", text="\n"))
+    localize_lang_switcher(tree, page, loc)
     out = serialize(tree, {"translated": translated, "strip_nb": loc not in ("zh-hans", "ko"), "drop_comments": True})
+    out = insert_lang_note(out, page, by_text, warnings, loc)
+    out = localize_mailto(out, by_text)
     out = re.sub(r"\n{3,}", "\n\n", out)
     return out, missing, len(units)
 

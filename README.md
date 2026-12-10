@@ -58,6 +58,8 @@ python3 build.py --check  # 展開漏れがあれば exit 1（コミット前・
 | `partials/footer.html` | フッター |
 | `partials/cta-bar.html` | モバイル固定CTAバー |
 
+言語スイッチャーは `partials/header.html` に静的リンクで書いてある（JS無効でも各言語版へ移動できる。言語版側の相対パスと `aria-current` は `tools/i18n.py build` が書き換える）。言語を増やすときはここにも1行足す。
+
 partial 内では `{{page}}`（ページID）と、行単位のブロック `{{#only submit,tickets}} … {{/only}}`（列挙ページのみ出力）／`{{#except sponsors}} … {{/except}}`（列挙ページを除外）が使える。応募ページ・チケットページのCTAが外部サイトへ直行する、協賛ページのバーがメール問い合わせ（mailto:info@sugoiai.org）になる、といったページ差はこのブロックで表現している。新しいページを作るときは、既存ページからマーカーごとコピーして `build.py` を実行すればよい。
 
 ## 多言語（en／fr／de／zh-hans／ko）
@@ -69,7 +71,7 @@ partial 内では `{{page}}`（ページID）と、行単位のブロック `{{#
 4. `python3 tools/i18n.py build` … 言語版ページ、`assets/js/i18n/<lang>.js`、ルートページの hreflang、`sitemap.xml` を生成。未翻訳は日本語のまま出力して件数を表示する
 5. `python3 tools/i18n.py check` … 訳文のタグ・リンクが原文と一致するか検査（CI用。警告があれば exit 1）
 
-翻訳の単位はブロック要素の中身（インラインタグを含む）。英独仏では `<span class="nb">` を生成時に外す。JS が描画する文字列（役職・ニュース・ティア名など）は `site.js` の `t()` が `window.SAIFF_I18N` で置き換える。言語版は `config.js` の `currentLocale` をページ側で上書きし、アセットは `../assets/` を参照する。
+翻訳の単位はブロック要素の中身（インラインタグを含む）。`translate="no"` を付けた要素の中は翻訳対象にしない。言語版にだけ出す「本サイトの正文は日本語版です」の注記は `tools/i18n.py` の `LANG_NOTE` が原文で、生成時に全ページのフッターと `<div data-lang-note></div>` を置いた位置（submit 本文）へ入る（日本語ページには出ない）。`mailto:` の件名は日本語のまま書けば、`ja.json` に件名が載り、生成時に各言語の訳へ差し替わる。英独仏では `<span class="nb">` を生成時に外す。JS が描画する文字列（役職・ニュース・ティア名など）は `site.js` の `t()` が `window.SAIFF_I18N` で置き換える。言語版は `config.js` の `currentLocale` をページ側で上書きし、アセットは `../assets/` を参照する。
 
 ## 運用で触るのは基本この2ファイル
 
@@ -78,10 +80,10 @@ partial 内では `{{page}}`（ページID）と、行単位のブロック `{{#
 |---|---|
 | `phase` | **手動フェーズフラグ**（0 ティザー／1 応募受付／2 チケット販売／3 会期中／4 アーカイブ）。Hero主CTA・カウントダウン対象・ナビ・各LPの表示ブロック・公開ページが一括で切り替わる。現在 **2** |
 | `ticketSale` | チケット販売状態。`"off"`（販売前：「先行販売の通知を受け取る」）／`"presale"`（先行販売＝CAMPFIRE：「チケット先行販売／CAMPFIREで受付中」。ヘッダー・固定CTAバー・各ページの販売ボタンがすべて CAMPFIRE `ext.crowdfunding` へ直行。2026-12-06 解禁）／`"general"`（一般販売＝teket：「チケットを買う」）。常時CTA・/tickets の購入導線が一括で切り替わる。現在 **presale** |
-| `submissions` | 応募受付状態（フェーズと独立）。`"soon"`（受付開始前：応募ボタンはグレーアウトし「12月受付開始予定」。12月の受付開始まで）／`"open"`（受付中：ボタンが FilmFreeway へ直行）／`"closed"`（締切後）。HTML側は `data-submit="soon|on|off"`。現在 **soon**。各HTMLの `<html data-submit>` も揃える（JS無効時用） |
+| `submissions` | 応募受付状態（フェーズと独立）。`"soon"`（受付開始前：応募ボタンはグレーアウトし「12月受付開始予定」。12月の受付開始まで）／`"open"`（受付中：ボタンが FilmFreeway へ直行）／`"closed"`（締切後）。HTML側は `data-submit="soon|on|off"`。現在 **soon**。各HTMLの `<html data-phase／data-tickets／data-submit／data-selection>`（JS無効時用）は `python3 build.py` が config.js の値から書き換える |
 | `selectionScreening` | セレクション上映（二次選考通過作品の SCARTS スタジオ／コート無料上映）の掲載フラグ。上映は確定したため `true`（2026-10-12）。各HTMLの `<html data-selection="on">` と揃えてある。HTML側は `data-selection="on"`（掲載時に出す）／`"off"`（非掲載のときだけ出す） |
 | `dates` | 開催日（確定・カウントダウンは劇場開場 11:30）、応募締切（確定：2027-03-31 23:59 JST）、クラファン終了（2027-01-31） |
-| `ext` | 外部サービスURLの一元管理（応募＝FilmFreeway `submit`／CAMPFIRE `crowdfunding`／teket `tickets`／Tally／TimeRex／SNS…すべて＜仮＞。実URL確定後に差し替え）。HTML側は `<a data-ext="キー">`。UTMは自動付与 |
+| `ext` | 外部サービスURLの一元管理（応募＝FilmFreeway `submit`。応募ボタンの静的な href も `python3 build.py` がこの値から書き換える／CAMPFIRE `crowdfunding`／teket `tickets`／Tally／TimeRex／SNS…すべて＜仮＞。実URL確定後に差し替え）。HTML側は `<a data-ext="キー">`。UTMは自動付与 |
 | （計測） | **Cloudflare Web Analytics** を Cloudflare 側で有効化・自動挿入。サイト側に解析タグ・Cookie・ストレージなし、同意バナーなし。GA4／GTM／Meta Pixel／Plausible 等は追加しない |
 | `locales` | 言語一覧。`available:true` にした言語だけスイッチャーで有効化 |
 
@@ -100,9 +102,20 @@ HTML側の仕組み：`data-show="1 2"` を付けた要素は、そのフェー�
 |---|---|
 | 12月〜 | CAMPFIRE 開始（2026-12-06 `ext.crowdfunding` に実URLを設定済み）。支援が入るたびに `supporters.js` に追記。（セレクション上映は確定済みのため切替不要） |
 | 11月前半 | 公式サイト公開。`data.js` news 第1報の date を確定。FilmFreeway 申請 |
-| 12月 | 作品応募の受付開始（FilmFreeway 承認後）→ `ext.submit` を実URLに、`submissions:"open"` ＋各HTMLの `data-submit="on"` |
-| 12月 | teket 公開 → `ext.tickets` を実URLに、`ticketSale:"general"` ＋各HTMLの `data-tickets="general"`。sponsors の実績欄コメントを外す |
-| 4/15 | 作品情報・入選発表（program のダミー差し替え） |
+| 12月 | 作品応募の受付開始（FilmFreeway リスティング公開後）→ 下記「FilmFreeway 公開時の差し替え手順」 |
+| 2027年1月 | クラウドファンディング支援者へ teket の引換コードを送付（1月中）。1月下旬に teket 一般販売 → `ext.tickets` を実URLに、`ticketSale:"general"` → `python3 build.py` → `python3 tools/i18n.py build`。sponsors の実績欄コメントを外す |
+| 3/31 | 応募締切（水・23:59 JST）→ `submissions:"closed"` → `python3 build.py` → `python3 tools/i18n.py build` |
+| 4/18（日） | 二次選考通過作品の発表（全応募者へ FilmFreeway 経由で通知） |
+| 4/25（日） | 最終選考通過作品（ファイナリスト）の発表（二次選考通過者へ FilmFreeway 経由で通知）。作品情報の公開（program のダミー差し替え） |
+
+### FilmFreeway 公開時の差し替え手順
+応募ボタンのリンク先は `assets/js/config.js` の `ext.submit` 1か所だけで管理している（全ページ・全言語共通）。
+
+1. `assets/js/config.js`：`ext.submit` に FilmFreeway のリスティングURLを入れ、`submissions` を `"open"` にする
+2. `python3 build.py` … 各ページの `<html data-submit>` と応募ボタンの静的 href（JS無効時用）を config.js に合わせる
+3. 開始日を明記する場合は、日本語ページの「12月受付開始予定」「2026年12月」（`partials/header.html`・`partials/cta-bar.html`・`index.html`・`submit.html`・`guideline.html`）を直して `python3 build.py` → `python3 tools/i18n.py extract` → 各 `i18n/<lang>.json` に訳を追加（受付中は `data-submit="on"` 側の文言が表示されるので、開始日を書かないなら文言の変更は不要）
+4. `python3 tools/i18n.py build` → `python3 tools/i18n.py check` … 言語版に反映
+5. `assets/js/data.js` の news「FilmFreeway での作品応募を受け付けています」のコメントを外し、date を確定する
 
 ## 計測（KPI＝外部送客クリック数）
 アクセス解析は **Cloudflare Web Analytics**（Cloudflare 側で有効化・自動挿入。サイト側にスクリプトなし・Cookie／localStorage 不使用・同意バナーなし）。カスタムイベントは送信しない。`data-ext` 付きリンクのクリックは `?phase=N` プレビュー時のみコンソールに `outbound_click` を出力（`ext`／`target`＝creator・audience・sponsor／`pos`／`lang`／`phase`／`page`）。外部送客の実数は、UTM 付きURLで遷移先（CAMPFIRE／teket／Tally 等）側の計測から把握する。UTMは `utm_source=saiff_site&utm_medium=referral&utm_campaign=phase{N}_{lang}&utm_content={page}_{ext}_{pos}`。軸は **言語 × ターゲット × フェーズ**。
@@ -115,7 +128,7 @@ HTML側の仕組み：`data-show="1 2"` を付けた要素は、そのフェー�
 - **お問い合わせの方針**：すべて `mailto:info@sugoiai.org` に直行させる（外部フォームは使わない）。新しい問い合わせ導線を足すときもフォームにしない
 
 ## ＜仮＞で置いている情報（要確定）
-確定：**開催日 2027-05-04／応募締切 2027-03-31 23:59 JST／会場 札幌文化芸術劇場 hitaru（4F・1〜2階席1,686席）＋SCARTS／想定来場 約1,000人／時間割／券種・料金（劇場入場1,000・指定席／オンラインアーカイブ1,000／現地フル参加5,000（2026-10-12 劇場・アーカイブを1,000円に変更。現地フル参加の内訳は要再確認）。通し券・学生券なし）／クラファンは CAMPFIRE で確定／販売（CAMPFIRE 2026年12月〜2027年1月 → teket 12月公開・4/15本格販売）／応募料 $10（応募開始 2026年12月）／応募本数 1人1本（最大2本）／応募窓口 FilmFreeway／審査の三段階（4/15発表・本数非公開・「落選」不使用）／受賞作品は開催後オンライン公開（支援者に1週間先行）／二次選考通過作品は SCARTS コート（10:00〜13:00）・スタジオA／B（10:00〜21:00）で上映（確定・10:00開始）・最終選考通過作品は劇場 hitaru で上映／部門名「メインセレクション／Main Selection」（単一部門・ジャンル不問）／協賛メニュー構成（プラチナ4社・ゴールド6社・シルバー・スポンサー（3万円または同等のサービス等の提供）＋招聘スポンサー（1万円／口））・申込締切・データ提出とも 2027-04-25（2026-10-12 変更）／劇場内の協賛表示は本編開始前CM（プラチナ・ゴールドのみ。プラチナ1分30秒以内・ゴールド30秒以内。2026-11-01 追加）・企業賞・クロージングクレジット・ホワイエブースの4つのみ。SCARTS コート・スタジオのループ上映内CM（シルバー以上）は1分30秒以内。各プランに応じて提供し、条件付き特典はない（施設回答 2026-10-12、`saiff-site-sponsor-requirements-v3.md`）／審査員長 岸本悠佑（久保俊哉は当面非掲載）／主催 札幌国際AI映画祭実行委員会・札幌すごいAI会（非営利）**（2026-10-04 確定。`saiff-site-fix-requirements-v2.md` 参照）。それ以外は仮：
+確定：**開催日 2027-05-04／応募締切 2027-03-31 23:59 JST／会場 札幌文化芸術劇場 hitaru（4F・1〜2階席1,686席）＋SCARTS／想定来場 約1,000人／時間割／券種・料金（劇場入場1,000・指定席／オンラインアーカイブ1,000／現地フル参加5,000（2026-10-12 劇場・アーカイブを1,000円に変更。現地フル参加の内訳は要再確認）。通し券・学生券なし）／クラファンは CAMPFIRE で確定／販売（CAMPFIRE 2026年12月〜2027年1月 → teket 一般販売は2027年1月下旬から。引換コードは1月中に送付）／応募料 $10（応募開始 2026年12月。返金なし）／応募本数 1応募者（個人またはチーム）2本まで／応募窓口 FilmFreeway／審査の三段階（二次選考通過 4/18・最終選考通過 4/25 発表。本数非公開・「落選」不使用。結果は FilmFreeway 経由で通知）／賞金なし・優秀賞は全ファイナリスト作品・渡航費と滞在費は各自負担・英語字幕の焼き込み必須（2026-12-11 改定。制作ガイドライン 2026年12月版）／受賞作品（優秀賞を含む）は開催後オンライン公開（支援者に1週間先行）／二次選考通過作品は SCARTS コート（10:00〜13:00）・スタジオA／B（10:00〜21:00）で上映（確定・10:00開始）・最終選考通過作品は劇場 hitaru で上映／部門名「メインセレクション／Main Selection」（単一部門・ジャンル不問）／協賛メニュー構成（プラチナ4社・ゴールド6社・シルバー・スポンサー（3万円または同等のサービス等の提供）＋招聘スポンサー（1万円／口））・申込締切・データ提出とも 2027-04-25（2026-10-12 変更）／劇場内の協賛表示は本編開始前CM（プラチナ・ゴールドのみ。プラチナ1分30秒以内・ゴールド30秒以内。2026-11-01 追加）・企業賞・クロージングクレジット・ホワイエブースの4つのみ。SCARTS コート・スタジオのループ上映内CM（シルバー以上）は1分30秒以内。各プランに応じて提供し、条件付き特典はない（施設回答 2026-10-12、`saiff-site-sponsor-requirements-v3.md`）／審査員長 岸本悠佑（久保俊哉は当面非掲載）／主催 札幌国際AI映画祭実行委員会・札幌すごいAI会（非営利）**（2026-10-04 確定。`saiff-site-fix-requirements-v2.md` 参照）。それ以外は仮：
 
 （2026-10-12 時点の未確定一覧）
 
@@ -129,7 +142,7 @@ HTML側の仕組み：`data-show="1 2"` を付けた要素は、そのフェー�
 - 登壇者（data.js で全員コメントアウト中）、ほかの審査員、講演タイトル。index／program／submit のリードに「順次発表」表記あり
 - 後援・協力（index 開催概要「＜仮・調整中＞」）
 - スポンサー：概要1枚PDF（`assets/docs/saiff-overview.pdf`。リンクはコメントアウト中）、Platinum／Gold／Silver／招聘／後援のロゴ（data.js でコメントアウト中）
-- 応募：応募開始日（12月○日）、賞の選出方法（「調整中」表記）。#rules／#guide／#faq はコメントアウト中
+- 応募：応募開始日（12月○日）。#rules／#guide／#faq はコメントアウト中（中身は旧ルールのまま。公開前に 2026年12月版ガイドラインに合わせて書き直す）
 - 現地フル参加 5,000円の内訳（劇場1,000円に変更したため旧内訳を削除）
 - hitaru 営利切替の料金区分の根拠（施設に再確認。3/20 に成立数確定 → 1社以上なら申請、期限 4/4）
 - 交流会のドリンク提供、想定応募数

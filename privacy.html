@@ -71,16 +71,16 @@
         <li><a href="supporters.html">支援者</a></li>
       </ul>
     </nav>
-    <!-- 言語切替：nav の外に置き、モバイルではハンバーガーの左に出す（order で位置を制御） -->
+    <!-- 言語切替（JS無効時もこの静的リンクで各言語版へ移動できる。言語版では tools/i18n.py が相対パスと aria-current を書き換える。言語を増やすときはここにも1行足す）：nav の外に置き、モバイルではハンバーガーの左に出す（order で位置を制御） -->
     <details class="lang">
       <summary aria-label="言語を選択 / Language" title="言語を選択 / Language"><svg class="lang__icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18M5 7.5c3 1.6 11 1.6 14 0M5 16.5c3-1.6 11-1.6 14 0"/></svg><span class="sr-only">日本語</span></summary>
-      <ul>
-        <li><a href="privacy.html" lang="ja" aria-current="true">日本語</a></li>
-        <li><span lang="en">English <small>準備中</small></span></li>
-        <li><span lang="fr">Français <small>準備中</small></span></li>
-        <li><span lang="de">Deutsch <small>準備中</small></span></li>
-        <li><span lang="zh-Hans">简体中文 <small>準備中</small></span></li>
-        <li><span lang="ko">한국어 <small>準備中</small></span></li>
+      <ul translate="no">
+        <li><a href="privacy.html" lang="ja" hreflang="ja" aria-current="true">日本語</a></li>
+        <li><a href="en/privacy.html" lang="en" hreflang="en">English</a></li>
+        <li><a href="fr/privacy.html" lang="fr" hreflang="fr">Français</a></li>
+        <li><a href="de/privacy.html" lang="de" hreflang="de">Deutsch</a></li>
+        <li><a href="zh-hans/privacy.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+        <li><a href="ko/privacy.html" lang="ko" hreflang="ko">한국어</a></li>
       </ul>
     </details>
   </div>
@@ -106,7 +106,7 @@
 
   <section class="section">
     <div class="container container--narrow">
-      <p class="notice">本ページの正文は日本語版および英語版とします。その他の言語は参考訳であり、解釈に相違がある場合は正文に従います。</p>
+      <p class="notice">本ページの正文は日本語版とします。その他の言語は参考訳であり、解釈に相違がある場合は正文に従います。</p>
 
       <div class="articles" style="margin-top:56px">
         <div class="article"><h2 class="h3" id="operator">事業者</h2><p>札幌国際AI映画祭実行委員会（以下「当委員会」）<br>所在地：請求があった場合、遅滞なく開示します　個人情報保護管理者：岸本悠佑</p></div>
@@ -114,7 +114,7 @@
         <div class="article"><h2 class="h3" id="collect">取得する情報</h2><ul>
           <li>お問い合わせ・協賛のご相談時（メール）：氏名、所属、メールアドレス、お問い合わせ内容</li>
           <li>サイト閲覧時：アクセス解析のための情報（詳細は「<a href="#analytics">アクセス解析について</a>」）</li>
-        </ul><p>作品応募およびチケット購入に伴う個人情報・決済情報は、それぞれの外部サービス（応募フォーム、クラウドファンディングサイト、チケット販売サイト）が取得し、各サービスのプライバシーポリシーが適用されます。当委員会は、運営に必要な範囲でこれらのサービスから情報の提供を受けます。</p></div>
+        </ul><p>作品応募およびチケット購入に伴う個人情報・決済情報は、それぞれの外部サービス（応募フォーム、クラウドファンディングサイト、チケット販売サイト）が取得し、各サービスのプライバシーポリシーが適用されます。当委員会は、運営に必要な範囲でこれらのサービスから情報の提供を受けます。作品応募に伴って当委員会が提供を受けた応募者の情報は、当委員会が日本国内で管理し、審査・通知・上映運営の目的に限って用います。</p></div>
 
         <div class="article"><h2 class="h3" id="purpose">利用目的</h2><ul>
           <li>映画祭に関するご案内、応募締切・チケット発売等の通知</li>

@@ -71,16 +71,16 @@
         <li><a href="supporters.html">支援者</a></li>
       </ul>
     </nav>
-    <!-- 言語切替：nav の外に置き、モバイルではハンバーガーの左に出す（order で位置を制御） -->
+    <!-- 言語切替（JS無効時もこの静的リンクで各言語版へ移動できる。言語版では tools/i18n.py が相対パスと aria-current を書き換える。言語を増やすときはここにも1行足す）：nav の外に置き、モバイルではハンバーガーの左に出す（order で位置を制御） -->
     <details class="lang">
       <summary aria-label="言語を選択 / Language" title="言語を選択 / Language"><svg class="lang__icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18M5 7.5c3 1.6 11 1.6 14 0M5 16.5c3-1.6 11-1.6 14 0"/></svg><span class="sr-only">日本語</span></summary>
-      <ul>
-        <li><a href="submit.html" lang="ja" aria-current="true">日本語</a></li>
-        <li><span lang="en">English <small>準備中</small></span></li>
-        <li><span lang="fr">Français <small>準備中</small></span></li>
-        <li><span lang="de">Deutsch <small>準備中</small></span></li>
-        <li><span lang="zh-Hans">简体中文 <small>準備中</small></span></li>
-        <li><span lang="ko">한국어 <small>準備中</small></span></li>
+      <ul translate="no">
+        <li><a href="submit.html" lang="ja" hreflang="ja" aria-current="true">日本語</a></li>
+        <li><a href="en/submit.html" lang="en" hreflang="en">English</a></li>
+        <li><a href="fr/submit.html" lang="fr" hreflang="fr">Français</a></li>
+        <li><a href="de/submit.html" lang="de" hreflang="de">Deutsch</a></li>
+        <li><a href="zh-hans/submit.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+        <li><a href="ko/submit.html" lang="ko" hreflang="ko">한국어</a></li>
       </ul>
     </details>
   </div>
@@ -98,8 +98,8 @@
 
       <!-- 上映の約束（最前面）：二次選考通過＝SCARTS、最終選考通過＝劇場 hitaru -->
       <dl class="fv-facts fv-facts--stage">
-        <div><dt>SECOND SELECTION ／ 二次選考通過</dt><dd><strong><span class="nb">SCARTS コート・</span><span class="nb">スタジオで上映</span></strong><span class="small">入場無料のセレクション上映（同じ建物の 1F／2F）</span></dd></div>
-        <div><dt>FINAL SELECTION ／ 最終選考通過</dt><dd><strong><span class="nb">劇場 hitaru の</span><span class="nb">大スクリーンで上映</span></strong><span class="small">1,686席・各賞の審査対象</span></dd></div>
+        <div><dt>OFFICIAL SELECTION ／ 二次選考通過</dt><dd><strong><span class="nb">SCARTS コート・</span><span class="nb">スタジオで上映</span></strong><span class="small">入場無料のセレクション上映（同じ建物の 1F／2F）</span></dd></div>
+        <div><dt>FINALIST ／ 最終選考通過</dt><dd><strong><span class="nb">劇場 hitaru の</span><span class="nb">大スクリーンで上映</span></strong><span class="small">1,686席・各賞の審査対象</span></dd></div>
       </dl>
 
       <dl class="fv-facts">
@@ -121,7 +121,7 @@
           <a class="btn btn--gold btn--lg" data-ext="submit" data-target="creator" data-pos="fv" href="https://filmfreeway.com/">FilmFreeway で応募する <span class="ext" aria-hidden="true">↗</span></a>
           <a class="btn btn--ghost btn--lg" href="#categories">募集作品・形式を見る</a>
         </div>
-        <span class="ext-note">応募は FilmFreeway で受け付けます。1人1本（最大2本）。外部サービスに移動します。</span>
+        <span class="ext-note">応募は FilmFreeway で受け付けます。1応募者（個人またはチーム）につき2本まで。外部サービスに移動します。</span>
       </div>
 
       <!-- 受付開始前（config.js submissions:"soon"）：FilmFreeway 承認までボタンはグレーアウト -->
@@ -169,11 +169,11 @@
 
       <h3 class="h3 reveal" id="process" style="margin-top:64px;text-align:center">審査の流れ</h3>
       <ol class="steps reveal" style="max-width:760px;margin:24px auto 0">
-        <li><h4 class="h4">一次審査</h4><p class="muted small">応募されたすべての作品を審査します。</p></li>
-        <li><h4 class="h4">二次選考通過 ―― SCARTS での上映が確定</h4><p class="muted small">二次選考を通過した作品は、2027年4月15日に発表し、映画祭当日に SCARTS コート・スタジオA／Bで上映します（セレクション上映／10:00 開始・入場無料）。</p></li>
-        <li><h4 class="h4">最終選考通過（ファイナリスト） ―― 劇場 hitaru での上映が確定</h4><p class="muted small">最終選考を通過した作品は、さらに札幌文化芸術劇場 hitaru の大スクリーンで上映し、各賞の審査対象になります。</p></li>
+        <li><h4 class="h4">一次審査</h4><p class="muted small">応募されたすべての作品を、実行委員会の選考チームが視聴して審査します。</p></li>
+        <li><h4 class="h4">二次選考通過 ―― SCARTS での上映が確定</h4><p class="muted small">二次選考を通過した作品は、2027年4月18日（日）（日本時間）に発表し、映画祭当日に SCARTS コート・スタジオA／Bで上映します（セレクション上映／10:00 開始・入場無料）。二次選考通過作品は、すべて最終選考の対象になります。</p></li>
+        <li><h4 class="h4">最終選考通過（ファイナリスト） ―― 劇場 hitaru での上映が確定</h4><p class="muted small">最終選考を通過した作品は、2027年4月25日（日）（日本時間）に発表し、さらに札幌文化芸術劇場 hitaru の大スクリーンで上映します。すべての作品に優秀賞を贈り、グランプリほか各賞の対象になります。</p></li>
       </ol>
-      <p class="notice reveal" style="max-width:760px;margin-inline:auto">二次選考通過作品と最終選考通過作品は、<strong>2027年4月15日</strong>に同時に発表します。通過本数は公表しません。結果は応募者全員に FilmFreeway 経由でお知らせします。</p>
+      <p class="notice reveal" style="max-width:760px;margin-inline:auto">結果はすべて FilmFreeway 経由でお知らせします。<strong>2027年4月18日（日）</strong>に応募者全員へ二次選考の結果を、<strong>2027年4月25日（日）</strong>に二次選考通過者へ最終選考の結果を通知します（いずれも日本時間）。二次選考通過者は全員が最終選考の対象です。現地参加を検討される方は、4月18日の時点で渡航の準備を始めてください。通過本数は公表しません。</p>
     </div>
   </section>
 
@@ -183,24 +183,38 @@
       <header class="sec-head reveal">
         <span class="sec-head__en">Awards</span>
         <h2 class="sec-head__ja">賞</h2>
-        <p class="sec-head__lead">各賞は、最終選考を通過し、2027年5月4日に札幌文化芸術劇場 hitaru の大スクリーンで上映される作品の中から選びます。問うのは技術の新しさではなく、その物語が人の心をどこまで動かしたか。<span class="tbd">＜選出方法は調整中＞</span></p>
+        <p class="sec-head__lead">問うのは技術の新しさではなく、その物語が人の心をどこまで動かしたか。各賞の対象と決め方は、下の「選考と賞の決め方」のとおりです。</p>
       </header>
       <div class="grid grid--4">
-        <div class="award award--grand reveal"><img src="assets/img/logo-160.png" srcset="assets/img/logo.png 2x" alt="" width="64" height="64"><p class="award__en">Grand Prix</p><p class="award__name">グランプリ</p><p class="award__sub">最優秀作品</p><p class="award__note">全応募作品の頂点。物語の力で、この日もっとも深く人の心を動かした一作に。トロフィーを授与します。</p></div>
+        <div class="award award--grand reveal"><img src="assets/img/logo-160.png" srcset="assets/img/logo.png 2x" alt="" width="64" height="64"><p class="award__en">Grand Prix</p><p class="award__name">グランプリ</p><p class="award__sub">最優秀作品</p><p class="award__note">全応募作品の頂点。物語の力で、この日もっとも深く人の心を動かした一作に。</p></div>
         <div class="award reveal"><p class="award__en">Jury Prize</p><p class="award__name">審査員特別賞</p><p class="award__note">審査員一人ひとりが、自らの名において選ぶ一作。順位ではなく「この作品を、見届けずにはいられなかった」という個人の確信に贈る賞。</p></div>
         <div class="award reveal"><p class="award__en">Sponsor Prize</p><p class="award__name">企業賞</p><p class="award__note">協賛企業（最大4社）がそれぞれ命名し、授賞式で授与する賞。創り手と企業の、最初の出会いを刻む賞。</p></div>
-        <div class="award reveal"><p class="award__en">SAPPORO Prize</p><p class="award__name">SAPPORO賞</p><p class="award__note">札幌にゆかりのある創り手の作品、または札幌を題材にした作品に。この街から世界へ向かう物語を称える賞。</p></div>
-        <div class="award reveal"><p class="award__en">Excellence Award</p><p class="award__name">優秀賞</p><p class="award__note">劇場上映ファイナリストのうち、映画祭当日に札幌の会場へ来場したクリエイターに授与します。物語を携えて、この街まで来てくれたことへの賞。</p></div>
+        <div class="award reveal"><p class="award__en">SAPPORO Prize</p><p class="award__name">SAPPORO賞</p><p class="award__note">札幌にゆかりのある創り手の作品、または札幌を題材にした作品に。二次選考通過作品と最終選考通過作品の両方が対象です。この街から世界へ向かう物語を称える賞。</p></div>
+        <div class="award reveal"><p class="award__en">Excellence Award</p><p class="award__name">優秀賞</p><p class="award__note">劇場で上映するすべてのファイナリスト作品に授与します。</p></div>
       </div>
 
-      <p class="notice reveal" style="max-width:880px;margin:40px auto 0"><strong>受賞作品は開催後、公式チャンネル等でオンライン公開します。</strong>クラウドファンディング支援者向けの先行上映（開催翌日から1週間）のあと、一般公開します。</p>
+      <div class="notice reveal" style="max-width:880px;margin:40px auto 0" id="award-rules">
+        <p class="card__label" style="margin-bottom:8px">How winners are chosen</p>
+        <p><strong>選考と賞の決め方</strong></p>
+        <p>一次審査・二次選考は、実行委員会の選考チームが応募全作品を視聴して行います。グランプリは、最終選考通過作品を対象に、審査員の合議で決定します。審査員特別賞は、審査員がそれぞれ一作を選びます。企業賞は、最終選考通過作品の中から協賛企業が選ぶか、審査員に委ねます。SAPPORO賞は、二次選考通過作品と最終選考通過作品の中から、札幌にゆかりのある創り手の作品または札幌を題材にした作品を対象に、審査員の合議で決定します。優秀賞は、最終選考通過作品のすべてに贈ります。</p>
+        <ul style="margin:10px 0 0">
+          <li>一つの作品が複数の賞を受賞することがあります。</li>
+          <li>該当する作品がない場合、賞を授与しないことがあります。</li>
+          <li><strong>賞金はありません。</strong></li>
+          <li>授賞式に来場した受賞者には、壇上でトロフィーを贈呈します。</li>
+          <li>選考通過作品には、公式ローレル（Official Selection／Finalist／各賞）を提供します。</li>
+        </ul>
+      </div>
+
+      <p class="notice reveal" style="max-width:880px;margin:40px auto 0"><strong>受賞作品（優秀賞を含むすべての賞）は開催後、公式YouTube等で全編を無料公開します。</strong>クラウドファンディング支援者向けの限定公開（開催翌日から1週間）のあと、一般公開します。許諾の範囲は <a href="guideline.html#rights-use">制作ガイドライン 04</a> をご覧ください。</p>
 
       <div class="notice reveal" style="max-width:880px;margin:40px auto 0" id="finalist">
-        <p class="card__label" style="margin-bottom:8px">Finalists &amp; On-site Award</p>
-        <p><strong>ファイナリスト（最終選考通過作品）の選出は、来場予定の有無にかかわらず、作品だけを基準に行います。</strong>ファイナリストの作品は当日 札幌文化芸術劇場 hitaru の大スクリーンで上映されます。</p>
+        <p class="card__label" style="margin-bottom:8px">Invitation &amp; Travel</p>
+        <p><strong>来場の有無は選考・受賞に影響しません。</strong></p>
         <ul style="margin:10px 0 0">
-          <li><strong>優秀賞</strong>は、ファイナリストのうち映画祭当日に現地参加したクリエイターに授与します。</li>
-          <li><strong>グランプリ、審査員特別賞、企業賞、SAPPORO賞</strong>は、現地参加の有無にかかわらず審査対象となり、受賞できます。</li>
+          <li>最終選考通過者は劇場上映、講演・トーク、交流会に招待します。渡航費・滞在費は各自のご負担です。</li>
+          <li>二次選考通過者の来場も歓迎します。セレクション上映は入場無料です。渡航費・滞在費は各自のご負担です。</li>
+          <li>主催者はビザ申請のための招へい状・身元保証書等の発行は行いません。希望者には英文の選出証明レターを発行します。</li>
           <li>最終選考通過作品は、上映後のクロージングクレジットにクレジット表記します。</li>
         </ul>
       </div>
@@ -215,26 +229,42 @@
         <h2 class="sec-head__ja">募集作品・形式</h2>
         <p class="sec-head__lead">部門は一つだけ。ストーリーも、アートも、MVも、アニメーションも、ドキュメンタリーも、まだ名前のないジャンルも。問うのは、その物語が人の心を動かすかどうかだけです。</p>
       </header>
+      <div data-lang-note></div>
       <p class="notice reveal" style="max-width:880px;margin-inline:auto"><strong>以下は現時点の概要です。</strong>募集作品・形式とスケジュールは変更になる場合があります。応募条件・応募手順の詳細は、決定次第このページで公開します。</p>
 
       <div class="cta-panel cta-panel--left reveal" style="max-width:880px;margin-inline:auto">
         <p class="card__label">Main Selection</p>
         <h3 class="h3 h3--gold" style="margin-bottom:14px">メインセレクション</h3>
         <p class="muted" style="margin:-6px 0 14px;letter-spacing:.06em">ジャンルを問わず、AIと人間の創造性が生み出す、新たな物語を選出する。</p>
-        <p class="spec-line"><b>上映時間</b>3分〜15分　／　<b>アスペクト比</b>16:9（1080p以上推奨）</p>
-        <p style="color:var(--color-text);margin-top:16px">ストーリー、アート、MV、アニメーション、ドキュメンタリー、実験映像……ジャンルは何でもOK（内容は全年齢対象の範囲で）。AI生成を主要手法として作られた映像作品なら応募できます。一部実写との組み合わせも可。言語自由・架空言語もOK（日本語以外・不自然な日本語の作品は日本語字幕必須）。</p>
+        <p class="spec-line"><b>上映時間</b>3分〜15分　／　<b>アスペクト比</b>16:9（1920×1080以上）</p>
+        <p style="color:var(--color-text);margin-top:16px">ストーリー、アート、MV、アニメーション、ドキュメンタリー、実験映像……ジャンルは何でもOK（内容は全年齢対象の範囲で）。生成AIを主要な制作手法として用いた映像作品なら応募できます。一部実写との組み合わせも可。言語自由・架空言語もOK（英語字幕の焼き込みが必要です。セリフ・ナレーションがなく、理解に言葉を要しない作品は字幕不要）。</p>
       </div>
 
       <div class="grid grid--2" style="margin-top:40px">
         <dl class="spec reveal">
-          <div><dt>応募資格</dt><dd>国籍・年齢・プロ／アマ不問。個人・チームいずれも可。未成年の方は保護者の同意を得てください。</dd></div>
+          <div><dt>応募資格</dt><dd>国籍・年齢・プロ／アマ不問。個人・チームいずれも可。18歳未満の方は保護者の同意が必要です。</dd></div>
           <div><dt>対象作品</dt><dd>生成AIを主要な制作手法として用いた映像作品。一部実写・実写との組み合わせも可。他映画祭への出品歴・公開歴は不問。</dd></div>
-          <div><dt>応募料</dt><dd><strong>$10</strong><br><span class="muted small">FilmFreeway 上で決済します（米ドル建て）。</span></dd></div>
+          <div><dt>応募本数</dt><dd>1応募者（個人またはチーム）につき2本まで。1本ごとに応募と応募料（10米ドル）が必要です。</dd></div>
+          <div><dt>応募料</dt><dd><strong>$10</strong>（10米ドル／1本）<br><span class="muted small">FilmFreeway 上で決済します（米ドル建て）。応募料は返金しません。応募の取り下げ、対象外の判定、選考除外の場合も同様です。主催者の判断で映画祭を中止した場合、応募料を返金します。延期した場合、応募は延期後の開催にそのまま持ち越します。</span><span class="muted small" style="display:block;margin-top:.8em">経済制裁や決済手段の制約、経済的な事情により応募料の支払いが難しい場合は、応募前に <a href="mailto:info@sugoiai.org?subject=%E3%80%90%E6%9C%AD%E5%B9%8C%E5%9B%BD%E9%9A%9BAI%E6%98%A0%E7%94%BB%E7%A5%AD%E3%80%91%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">info@sugoiai.org</a> までご相談ください。個別に対応を検討します。</span></dd></div>
+          <div><dt>お問い合わせ</dt><dd>日本語または英語で <a href="mailto:info@sugoiai.org?subject=%E3%80%90%E6%9C%AD%E5%B9%8C%E5%9B%BD%E9%9A%9BAI%E6%98%A0%E7%94%BB%E7%A5%AD%E3%80%91%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">info@sugoiai.org</a> へ。Discord でも相談できます（補助的な窓口です）。</dd></div>
         </dl>
         <dl class="spec reveal">
-          <div><dt>ファイル形式</dt><dd>MP4（H.264）、1920×1080以上推奨、16:9、ステレオ音声<br><span class="muted small">選考通過後、上映用マスターの提出をお願いする場合があります。</span></dd></div>
-          <div><dt>字幕</dt><dd>日本語以外の作品、または日本語が不自然な作品は<strong>日本語字幕が必須</strong>。海外審査員・来場者のため、英語字幕の併記を推奨します。</dd></div>
-          <div><dt>応募本数</dt><dd>1人（1チーム）1本。最大2本まで応募できます。</dd></div>
+          <div><dt>提出物</dt><dd><p>応募締切（2027年3月31日（水）23:59 日本時間）までに、次のすべてを FilmFreeway 上で提出してください。</p>
+            <ol style="margin:8px 0">
+              <li>作品ファイル（MP4／H.264、1920×1080以上、16:9、ステレオ、英語字幕焼き込み済み）</li>
+              <li>英語字幕のテキスト（タイムコード付きの SRT 形式を推奨。難しい場合はテキストファイルでも可）</li>
+              <li>音声が日本語の作品は、日本語の台本テキスト</li>
+            </ol>
+            <p class="muted small">セリフ・ナレーションがなく字幕不要の作品は、2と3の提出は不要です。テキストの提出方法は、FilmFreeway の応募フォームの案内に従ってください。</p>
+            <p class="muted small">上映には、応募した作品ファイルをそのまま使用します。応募時に、ファイルのダウンロードを許可する設定にしてください。</p>
+            <p class="muted small">締切までに提出物が揃っていない応募は、審査の対象外となることがあります。締切後の作品ファイルの差し替えは、原則として受け付けません。</p></dd></div>
+          <div><dt>字幕</dt><dd><p>応募作品には<strong>英語字幕を映像に焼き込んでください</strong>（音声が英語の作品も含みます）。</p>
+            <ul style="margin:8px 0">
+              <li>字幕の位置は画面下部中央を基本とします。表現上の必要がある場合はこの限りではありません。</li>
+              <li>日本語字幕は入れないでください。</li>
+              <li>セリフ・ナレーションがなく、理解に言葉を要しない作品は字幕不要です。</li>
+              <li>二次選考・最終選考の通過作品には、運営が上映用の日本語字幕を制作して付加します（画面右上・縦書きで統一）。音声が日本語の作品にも付けます。</li>
+            </ul></dd></div>
         </dl>
       </div>
 
@@ -242,11 +272,12 @@
       <ul class="timetable reveal" style="margin-top:24px">
         <li><time datetime="2026-12">2026.12</time><div><h4>応募受付開始（FilmFreeway）</h4><p>応募料は$10。開始日は X・Discord でお知らせします。</p></div></li>
         <li><time datetime="2027-03-31">2027.3.31</time><div><h4>応募締切（水曜・23:59 日本時間）</h4></div></li>
-        <li><time datetime="2027-04-15">2027.4.15</time><div><h4>二次選考通過作品・最終選考通過作品の発表</h4><p>二次選考通過作品は SCARTS コート・スタジオA／Bで、最終選考通過作品はさらに劇場 hitaru で上映します。応募者全員にメールで結果をお知らせします。</p></div></li>
-        <li><time datetime="2027-05-04">2027.5.4</time><div><h4>上映・授賞式（札幌文化芸術劇場 hitaru／SCARTS）</h4><p>最終選考通過者は、劇場と講演・トーク＆交流会にご招待します。渡航費は「クリエイター招聘基金」の範囲で支援します。二次選考通過者へのご招待はありません（作品は SCARTS で無料上映します）。</p></div></li>
-        <li><time datetime="2027-05">2027.5〜</time><div><h4>受賞作品のオンライン公開</h4><p>開催後、公式チャンネル等で公開します（クラウドファンディング支援者には1週間の先行上映）。</p></div></li>
+        <li><time datetime="2027-04-18">2027.4.18</time><div><h4>二次選考通過作品の発表（日曜・日本時間）</h4><p>応募者全員に、FilmFreeway 経由で二次選考の結果をお知らせします。二次選考通過作品は SCARTS コート・スタジオA／Bで上映します。二次選考通過者は全員が最終選考の対象です。現地参加を検討される方は、この時点で渡航の準備を始めてください。</p></div></li>
+        <li><time datetime="2027-04-25">2027.4.25</time><div><h4>最終選考通過作品（ファイナリスト）の発表（日曜・日本時間）</h4><p>二次選考通過者に、FilmFreeway 経由で最終選考の結果をお知らせします。最終選考通過作品は、さらに劇場 hitaru で上映します。</p></div></li>
+        <li><time datetime="2027-05-04">2027.5.4</time><div><h4>上映・授賞式（札幌文化芸術劇場 hitaru／SCARTS）</h4><p>最終選考通過者は劇場上映、講演・トーク、交流会に招待します。渡航費・滞在費は各自のご負担です。二次選考通過者の来場も歓迎します。セレクション上映は入場無料です。渡航費・滞在費は各自のご負担です。来場の有無は選考・受賞に影響しません。</p></div></li>
+        <li><time datetime="2027-05">2027.5〜</time><div><h4>受賞作品のオンライン公開</h4><p>受賞作品（優秀賞を含むすべての賞）を、開催後に公式YouTube等で公開します（クラウドファンディング支援者には1週間の限定公開を先に行います）。</p></div></li>
       </ul>
-      <p class="notice reveal" style="margin-top:24px">スケジュールは現時点の予定です。変更になる場合は、X・Discord でお知らせします。</p>
+      <p class="notice reveal" style="margin-top:24px">日付・時刻はすべて日本時間（JST）です。スケジュールは現時点の予定です。変更になる場合は、X・Discord でお知らせします。応募済みの方に影響する重要な変更は、FilmFreeway 経由で通知します。</p>
     </div>
   </section>
 
@@ -264,6 +295,8 @@
   </section>
 
   <!-- ============ 応募条件（#rules）・応募の手順（#guide）・FAQ（#faq）：内容を確定してから公開するため非表示。README「やることメモ」参照。
+       ※ 注意（2026-12-11）：以下のコメント内は旧ルール（日本語字幕必須・Discord投稿必須・招聘基金・1人1本・現地参加条件の優秀賞など）のまま。
+          公開する前に、上の #awards／#categories と guideline.html（2026年12月版）の内容に書き直すこと。
        公開時はこのコメントを外し、ページ上部の anchor-nav に「応募条件」「FAQ」を、FVのボタンを「応募条件を読む（#rules）」に戻す ============
   ==== 応募規約（最重要セクション） ====
   <section class="section" id="rules">
