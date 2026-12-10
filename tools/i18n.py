@@ -51,7 +51,7 @@ CONTAINER = {
     "table", "thead", "tbody", "tfoot", "tr", "figure", "details", "form", "fieldset", "dialog", "blockquote", "address",
     "noscript", "picture", "video", "select",
 }
-TR_ATTRS = {"alt", "title", "aria-label", "placeholder"}
+TR_ATTRS = {"alt", "title", "aria-label", "placeholder", "data-label", "data-empty"}  # data-label：スマホのカード型表の見出し／data-empty：一覧が空のときの文言
 META_NAMES = {"description", "og:description", "og:title", "og:site_name", "twitter:title", "twitter:description"}
 URL_ATTRS = {"href", "src", "poster", "action", "content"}
 
@@ -204,6 +204,9 @@ def walk_units(node, page, units):
         inner = inner_html(node)
         if JP.search(text_of(node)):
             units.append(("inner", norm(inner), node, f"{page} <{node.tag}>"))
+        else:  # 本文に日本語が無くても、中の要素の属性（<a><img alt="…"></a> の alt など）は拾う
+            for c in node.children:
+                walk_units(c, page, units)
         return
     for c in node.children:
         if c.kind == "text":

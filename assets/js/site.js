@@ -205,7 +205,7 @@
     $$('[data-component="supporters"]').forEach(function (box) {
       var tier = box.getAttribute("data-tier"); // founding | premium | (空=全員)
       var list = tier ? all.filter(function (s) { return s.tier === tier; }) : all;
-      var empty = box.getAttribute("data-empty") || "準備中";
+      var empty = box.getAttribute("data-empty") || t("準備中");
       box.textContent = "";
       if (!list.length) { box.appendChild(h("p", { class: "muted small", style: "text-align:center", text: empty })); return; }
       // 種火ナンバーの名簿（表組み。PC3列／タブレット2列／スマホ1列）。全支援者もコース別も同じ体裁
