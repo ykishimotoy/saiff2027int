@@ -9,7 +9,7 @@
 3. **文字列の構造を保つ**：`＜仮・調整中＞` のような山括弧のプレースホルダーは `＜TBC – under coordination＞` のように山括弧を残して中身を訳す。`／` `｜` `―` `→` `✓` `↗` `✉` などの記号は、西洋語では ` / `, ` | `, ` — `, `→` に置き換えてよい（意味が同じなら）。
 4. **JSON として有効**であること。キーは id（例 `"s0001"`）、値は文字列。`"` は `\"` にエスケープ。881 entries すべてに値を入れる（空文字にしない）。
 5. **文体**：映画祭の公式サイト。格調があり、熱量のあるコピーライティング。見出しやタグラインは直訳より「同じ力を持つ表現」を優先。本文は丁寧だが堅苦しくない。フランス語は vouvoiement、ドイツ語は Sie。中国語（简体）は「您」を基本に、見出しは簡潔に。
-6. 長さ：ナビやボタンのラベル（`<a href="about.html">理念</a>` 等）は短く。ボタン内の2段目（`<span class="soon-tag">12月受付開始予定</span>`）も短く。
+6. 長さ：ナビやボタンのラベル（`<a href="about.html">理念</a>` 等）は短く。ボタン内の2段目（`<span class="soon-tag">12月下旬受付開始予定</span>`）も短く。
 7. 日付・金額の表記は各言語の慣習に（英：May 4, 2027 (Tue, holiday) / ¥1,000 ／ 仏：4 mai 2027 (mar., jour férié) / 1 000 ¥ ／ 独：4. Mai 2027 (Di., Feiertag) / 1.000 ¥ ／ 中：2027年5月4日（周二·节假日）/ 1,000日元）。
 8. 「Second Selection／Final Selection」は使わない（2026-12 改定）。段階名は Official Selection（二次選考通過）／Finalist（最終選考通過）。部門名「メインセレクション／Main Selection」は別物なのでそのまま。
 9. `mailto:` の href は原文どおり残す（件名は別 id で訳し、生成時に差し替わる）。
@@ -83,7 +83,7 @@
 | 法的表記／特定商取引法に基づく表記 | Legal Notice / Disclosure under the Act on Specified Commercial Transactions | Mentions légales / Mentions au titre de la loi japonaise sur les transactions commerciales spécifiées | Impressum / Angaben gemäß dem japanischen Gesetz über spezifizierte Handelsgeschäfte | 法律声明 / 根据《特定商业交易法》的标示 |
 | プライバシーポリシー | Privacy Policy | Politique de confidentialité | Datenschutzerklärung | 隐私政策 |
 | 準備中 | Coming soon | Bientôt | Demnächst | 准备中 |
-| 12月受付開始予定 | Opens in December | Ouverture en décembre | Start im Dezember | 预计12月开放 |
+| 12月下旬受付開始予定 | Opens in late December | Ouverture fin décembre | Start Ende Dezember | 预计12月下旬开放 |
 | 12月開始予定 | Opens in December | En décembre | Ab Dezember | 预计12月开始 |
 | ＜仮＞／＜調整中＞／＜順次発表＞ | ＜TBC＞ / ＜under coordination＞ / ＜to be announced＞ | ＜à confirmer＞ / ＜en cours＞ / ＜annonce à venir＞ | ＜vorläufig＞ / ＜in Abstimmung＞ / ＜wird bekannt gegeben＞ | ＜暂定＞ / ＜调整中＞ / ＜陆续公布＞ |
 | 2027年5月4日（火・祝） | May 4, 2027 (Tue, national holiday) | 4 mai 2027 (mardi, jour férié) | 4. Mai 2027 (Di., Feiertag) | 2027年5月4日（周二·节假日） |
@@ -127,7 +127,7 @@
 | 劇場入場（指定席）／オンラインアーカイブ／現地フル参加 | 극장 입장(지정석) / 온라인 아카이브 / 현장 풀 참가 |
 | 応募料／応募締切／制作ガイドライン | 참가비 / 공모 마감 / 제작 가이드라인 |
 | 法的表記／プライバシーポリシー | 법적 고지 / 개인정보 처리방침 |
-| 準備中／12月受付開始予定／12月開始予定 | 준비 중 / 12월 접수 시작 예정 / 12월 시작 예정 |
+| 準備中／12月下旬受付開始予定／12月開始予定 | 준비 중 / 12월 하순 접수 시작 예정 / 12월 시작 예정 |
 | ＜仮＞／＜調整中＞／＜順次発表＞ | ＜미정＞ / ＜조정 중＞ / ＜순차 발표＞ |
 | 2027年5月4日（火・祝）／1,000円 | 2027년 5월 4일(화·공휴일) / 1,000엔 |
 | 文体 | 존댓말(합쇼체 기본, 안내문은 해요체 가능). 見出し・タグラインは簡潔に。 |

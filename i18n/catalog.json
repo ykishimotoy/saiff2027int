@@ -60,14 +60,14 @@
   "ja": "作品を応募する"
  },
  {
-  "id": "s0012",
+  "id": "s1055",
   "ctx": "index.html <a title>",
-  "ja": "作品応募は12月受付開始予定"
+  "ja": "作品応募は12月下旬受付開始予定"
  },
  {
-  "id": "s0013",
+  "id": "s1056",
   "ctx": "index.html <a>",
-  "ja": "作品応募<span class=\"soon-tag\">12月受付開始予定</span>"
+  "ja": "作品応募<span class=\"soon-tag\">12月下旬受付開始予定</span>"
  },
  {
   "id": "s0014",
@@ -240,14 +240,14 @@
   "ja": "募集開始の通知を受け取る"
  },
  {
-  "id": "s0922",
+  "id": "s1057",
   "ctx": "index.html <p>",
-  "ja": "物語を解き放て。世界中から、AIを創作に用いた映像作品を募集します。<span data-submit=\"soon\">応募受付は12月開始予定。</span><span data-submit=\"on\">応募受付中。</span>応募料は$10、1応募者につき2本まで。ジャンル不問。応募窓口は FilmFreeway。"
+  "ja": "物語を解き放て。世界中から、AIを創作に用いた映像作品を募集します。<span data-submit=\"soon\">応募受付は12月下旬開始予定。</span><span data-submit=\"on\">応募受付中。</span>応募料は$10、1応募者につき2本まで。ジャンル不問。応募窓口は FilmFreeway。"
  },
  {
-  "id": "s0054",
+  "id": "s1058",
   "ctx": "index.html <span>",
-  "ja": "応募要項を見る（12月受付開始予定）"
+  "ja": "応募要項を見る（12月下旬受付開始予定）"
  },
  {
   "id": "s0055",
@@ -405,9 +405,9 @@
   "ja": "<span class=\"nb\">同じ時間、同じ場所で、</span><span class=\"nb\">一つの物語を。</span>"
  },
  {
-  "id": "s0086",
+  "id": "s1059",
   "ctx": "index.html <p>",
-  "ja": "2027年5月4日、札幌文化芸術劇場 hitaru／SCARTS。劇場入場1,000円・指定席。<span data-selection=\"on\">SCARTSでのセレクション上映は無料。</span><span data-sale=\"off presale\">先行支援は12月から CAMPFIRE で（2027年1月まで）。</span><span data-sale=\"general\">チケットは teket で販売中。</span><span data-submit=\"on\">作品の応募も受付中です。</span><span data-submit=\"soon\">作品応募は12月に受付開始予定です。</span>"
+  "ja": "2027年5月4日、札幌文化芸術劇場 hitaru／SCARTS。劇場入場1,000円・指定席。<span data-selection=\"on\">SCARTSでのセレクション上映は無料。</span><span data-sale=\"off presale\">先行支援は12月から CAMPFIRE で（2027年1月まで）。</span><span data-sale=\"general\">チケットは teket で販売中。</span><span data-submit=\"on\">作品の応募も受付中です。</span><span data-submit=\"soon\">作品応募は12月下旬に受付開始予定です。</span>"
  },
  {
   "id": "s0087",
@@ -1145,14 +1145,14 @@
   "ja": "応募は FilmFreeway で受け付けます。1応募者（個人またはチーム）につき2本まで。外部サービスに移動します。"
  },
  {
-  "id": "s0235",
+  "id": "s1060",
   "ctx": "submit.html <span>",
-  "ja": "FilmFreeway で応募する <span class=\"soon-tag\">12月受付開始予定</span>"
+  "ja": "FilmFreeway で応募する <span class=\"soon-tag\">12月下旬受付開始予定</span>"
  },
  {
-  "id": "s0236",
+  "id": "s1061",
   "ctx": "submit.html <span>",
-  "ja": "作品応募は <strong>2026年12月</strong>に FilmFreeway で受付開始予定です。応募料は$10。開始は X・Discord でお知らせします。"
+  "ja": "作品応募は <strong>2026年12月下旬</strong>に FilmFreeway で受付開始予定です。応募料は$10。開始は X・Discord でお知らせします。"
  },
  {
   "id": "s0237",
@@ -1420,9 +1420,9 @@
   "ja": "部門は一つだけ。ストーリーも、アートも、MVも、アニメーションも、ドキュメンタリーも、まだ名前のないジャンルも。問うのは、その物語が人の心を動かすかどうかだけです。"
  },
  {
-  "id": "s0282",
+  "id": "s1062",
   "ctx": "submit.html <p>",
-  "ja": "<strong>以下は現時点の概要です。</strong>募集作品・形式とスケジュールは変更になる場合があります。応募条件・応募手順の詳細は、決定次第このページで公開します。"
+  "ja": "<strong>以下は現時点の概要です。</strong>募集作品・形式とスケジュールは変更になる場合があります。<span data-submit=\"soon\">応募受付の開始前に掲載している内容は暫定版（案）で、FilmFreeway での応募受付の開始時点で掲載している内容を正式な募集要項とします。</span>応募条件・応募手順の詳細は、決定次第このページで公開します。"
  },
  {
   "id": "s0283",
@@ -1570,9 +1570,9 @@
   "ja": "応募受付開始（FilmFreeway）"
  },
  {
-  "id": "s0301",
+  "id": "s1063",
   "ctx": "submit.html <p>",
-  "ja": "応募料は$10。開始日は X・Discord でお知らせします。"
+  "ja": "12月下旬に開始予定。応募料は$10。開始日は X・Discord でお知らせします。"
  },
  {
   "id": "s0302",
@@ -1645,9 +1645,9 @@
   "ja": "<span class=\"nb\">種火はもう、</span><span class=\"nb\">その手にある。</span>"
  },
  {
-  "id": "s0314",
+  "id": "s1064",
   "ctx": "submit.html <p>",
-  "ja": "作品応募は2026年12月、FilmFreeway で受付開始予定。応募料は$10。X をフォローして開始を待つか、Discord で先に仲間を見つけておいてください。"
+  "ja": "作品応募は2026年12月下旬、FilmFreeway で受付開始予定。応募料は$10。X をフォローして開始を待つか、Discord で先に仲間を見つけておいてください。"
  },
  {
   "id": "s0315",
@@ -3840,6 +3840,11 @@
   "ja": "<a class=\"text-link\" href=\"submit.html#categories\">応募ページへ戻る</a>"
  },
  {
+  "id": "s1065",
+  "ctx": "guideline.html <p>",
+  "ja": "<strong>本ガイドラインは、応募受付の開始前に公開している暫定版（案）です。</strong>応募受付の開始までに、内容を変更する場合があります。FilmFreeway での応募受付の開始時点で本ページに掲載している版を、正式版とします。"
+ },
+ {
   "id": "s0752",
   "ctx": "guideline.html <p>",
   "ja": "本ガイドラインの正文は日本語版とします。その他の言語は参考訳であり、解釈に相違がある場合は正文に従います。"
@@ -4260,9 +4265,9 @@
   "ja": "版・改定"
  },
  {
-  "id": "s1027",
+  "id": "s1066",
   "ctx": "guideline.html <p>",
-  "ja": "本ガイドラインは2026年12月版です。主催者は本ガイドラインを改定することがあります。応募済みの方に影響する重要な変更は、FilmFreeway 経由で通知します。変更に同意できない場合、通知から14日以内の申し出により応募を取り下げ、応募料の返金を受けられます。"
+  "ja": "本ガイドラインは2026年12月版です。<span data-submit=\"soon\">応募受付の開始前は暫定版（案）であり、応募受付の開始時点で掲載している版を正式版とします。</span>主催者は本ガイドラインを改定することがあります。応募済みの方に影響する重要な変更は、FilmFreeway 経由で通知します。変更に同意できない場合、通知から14日以内の申し出により応募を取り下げ、応募料の返金を受けられます。"
  },
  {
   "id": "s1028",

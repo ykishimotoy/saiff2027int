@@ -80,7 +80,7 @@ partial 内では `{{page}}`（ページID）と、行単位のブロック `{{#
 |---|---|
 | `phase` | **手動フェーズフラグ**（0 ティザー／1 応募受付／2 チケット販売／3 会期中／4 アーカイブ）。Hero主CTA・カウントダウン対象・ナビ・各LPの表示ブロック・公開ページが一括で切り替わる。現在 **2** |
 | `ticketSale` | チケット販売状態。`"off"`（販売前：「先行販売の通知を受け取る」）／`"presale"`（先行販売＝CAMPFIRE：「チケット先行販売／CAMPFIREで受付中」。ヘッダー・固定CTAバー・各ページの販売ボタンがすべて CAMPFIRE `ext.crowdfunding` へ直行。2026-12-06 解禁）／`"general"`（一般販売＝teket：「チケットを買う」）。常時CTA・/tickets の購入導線が一括で切り替わる。現在 **presale** |
-| `submissions` | 応募受付状態（フェーズと独立）。`"soon"`（受付開始前：応募ボタンはグレーアウトし「12月受付開始予定」。12月の受付開始まで）／`"open"`（受付中：ボタンが FilmFreeway へ直行）／`"closed"`（締切後）。HTML側は `data-submit="soon|on|off"`。現在 **soon**。各HTMLの `<html data-phase／data-tickets／data-submit／data-selection>`（JS無効時用）は `python3 build.py` が config.js の値から書き換える |
+| `submissions` | 応募受付状態（フェーズと独立）。`"soon"`（受付開始前：応募ボタンはグレーアウトし「12月下旬受付開始予定」。12月の受付開始まで）／`"open"`（受付中：ボタンが FilmFreeway へ直行）／`"closed"`（締切後）。HTML側は `data-submit="soon|on|off"`。現在 **soon**。各HTMLの `<html data-phase／data-tickets／data-submit／data-selection>`（JS無効時用）は `python3 build.py` が config.js の値から書き換える |
 | `selectionScreening` | セレクション上映（二次選考通過作品の SCARTS スタジオ／コート無料上映）の掲載フラグ。上映は確定したため `true`（2026-10-12）。各HTMLの `<html data-selection="on">` と揃えてある。HTML側は `data-selection="on"`（掲載時に出す）／`"off"`（非掲載のときだけ出す） |
 | `dates` | 開催日（確定・カウントダウンは劇場開場 11:30）、応募締切（確定：2027-03-31 23:59 JST）、クラファン終了（2027-01-31） |
 | `ext` | 外部サービスURLの一元管理（応募＝FilmFreeway `submit`。応募ボタンの静的な href も `python3 build.py` がこの値から書き換える／CAMPFIRE `crowdfunding`／teket `tickets`／Tally／TimeRex／SNS…すべて＜仮＞。実URL確定後に差し替え）。HTML側は `<a data-ext="キー">`。UTMは自動付与 |
@@ -113,7 +113,7 @@ HTML側の仕組み：`data-show="1 2"` を付けた要素は、そのフェー�
 
 1. `assets/js/config.js`：`ext.submit` に FilmFreeway のリスティングURLを入れ、`submissions` を `"open"` にする
 2. `python3 build.py` … 各ページの `<html data-submit>` と応募ボタンの静的 href（JS無効時用）を config.js に合わせる
-3. 開始日を明記する場合は、日本語ページの「12月受付開始予定」「2026年12月」（`partials/header.html`・`partials/cta-bar.html`・`index.html`・`submit.html`・`guideline.html`）を直して `python3 build.py` → `python3 tools/i18n.py extract` → 各 `i18n/<lang>.json` に訳を追加（受付中は `data-submit="on"` 側の文言が表示されるので、開始日を書かないなら文言の変更は不要）
+3. 開始日を明記する場合は、日本語ページの「12月下旬受付開始予定」「2026年12月」（`partials/header.html`・`partials/cta-bar.html`・`index.html`・`submit.html`・`guideline.html`）を直して `python3 build.py` → `python3 tools/i18n.py extract` → 各 `i18n/<lang>.json` に訳を追加（受付中は `data-submit="on"` 側の文言が表示されるので、開始日を書かないなら文言の変更は不要）
 4. `python3 tools/i18n.py build` → `python3 tools/i18n.py check` … 言語版に反映
 5. `assets/js/data.js` の news「FilmFreeway での作品応募を受け付けています」のコメントを外し、date を確定する
 

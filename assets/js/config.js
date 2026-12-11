@@ -21,7 +21,7 @@ window.SAIFF = {
   ticketSale: "presale",
 
   /* 作品応募の受付状態（フェーズとは独立）
-     "soon"   … 受付開始前（12月の受付開始まで）。応募ボタンはグレーアウトし「12月受付開始予定」と表示
+     "soon"   … 受付開始前（12月下旬の受付開始まで）。応募ボタンはグレーアウトし「12月下旬受付開始予定」と表示
      "open"   … 受付中。応募ボタンが FilmFreeway（ext.submit）へ直行する。FilmFreeway 承認後に切り替える
      "closed" … 締切後（2027-03-31 以降）
      HTML側は data-submit="soon|on|off"（open→on、closed→off）。各HTMLの <html data-submit> は python3 build.py がこの値から書き換える */
