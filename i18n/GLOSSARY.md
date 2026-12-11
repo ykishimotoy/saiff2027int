@@ -79,7 +79,7 @@
 | 通し券／学生券 | day pass / student ticket | pass journée / tarif étudiant | Tageskarte / Studententicket | 通票 / 学生票 |
 | 応募料 | entry fee | frais d'inscription | Einreichgebühr | 报名费 |
 | 応募締切 | submission deadline | date limite | Einsendeschluss | 投稿截止 |
-| 制作ガイドライン | Production Guidelines | Directives de production | Produktionsrichtlinien | 制作指南 |
+| 応募規約・制作ガイドライン | Entry Rules and Production Guidelines | Règlement et directives de production | Teilnahmebedingungen und Produktionsrichtlinien | 报名规则·制作指南 |
 | 法的表記／特定商取引法に基づく表記 | Legal Notice / Disclosure under the Act on Specified Commercial Transactions | Mentions légales / Mentions au titre de la loi japonaise sur les transactions commerciales spécifiées | Impressum / Angaben gemäß dem japanischen Gesetz über spezifizierte Handelsgeschäfte | 法律声明 / 根据《特定商业交易法》的标示 |
 | プライバシーポリシー | Privacy Policy | Politique de confidentialité | Datenschutzerklärung | 隐私政策 |
 | 準備中 | Coming soon | Bientôt | Demnächst | 准备中 |
@@ -125,7 +125,7 @@
 | ファウンディングサポーター／プレミアムサポーター | 파운딩 서포터 / 프리미엄 서포터 |
 | クラウドファンディング／先行支援／先行販売／一般販売 | 크라우드펀딩 / 선행 후원 / 선행 판매 / 일반 판매 |
 | 劇場入場（指定席）／オンラインアーカイブ／現地フル参加 | 극장 입장(지정석) / 온라인 아카이브 / 현장 풀 참가 |
-| 応募料／応募締切／制作ガイドライン | 참가비 / 공모 마감 / 제작 가이드라인 |
+| 応募料／応募締切／応募規約・制作ガイドライン | 참가비 / 공모 마감 / 응모 규약·제작 가이드라인 |
 | 法的表記／プライバシーポリシー | 법적 고지 / 개인정보 처리방침 |
 | 準備中／12月下旬受付開始予定／12月開始予定 | 준비 중 / 12월 하순 접수 시작 예정 / 12월 시작 예정 |
 | ＜仮＞／＜調整中＞／＜順次発表＞ | ＜미정＞ / ＜조정 중＞ / ＜순차 발표＞ |
