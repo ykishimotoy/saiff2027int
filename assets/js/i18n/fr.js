@@ -10,6 +10,8 @@ window.SAIFF_I18N = {
  "AIクリエイティブ部長": "Responsable création IA",
  "赤獅子屋": "Akajishiya",
  "AIクリエイター": "Créateur IA",
+ "ナビゲーター": "Animation",
+ "アユネオ": "Ayuneo",
  "お知らせ": "Actualités",
  "公式サイトを公開しました。作品募集は12月に開始します": "Le site officiel est en ligne. L'appel à films ouvrira en décembre",
  "2027年5月4日、札幌文化芸術劇場 hitaru／SCARTS にて第1回を開催します。作品応募は12月から FilmFreeway で受け付けます（応募料は$10）。チケットの先行支援は12月から CAMPFIRE で受け付けます。": "La première édition aura lieu le 4 mai 2027 au Théâtre des arts et de la culture de Sapporo hitaru / SCARTS. Les candidatures seront acceptées à partir de décembre sur FilmFreeway (frais d'inscription : $10). Le soutien anticipé pour les billets ouvrira en décembre sur CAMPFIRE.",

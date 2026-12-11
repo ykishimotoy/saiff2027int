@@ -22,7 +22,8 @@ window.SAIFF_DATA = {
   committee: [
     { role: "実行委員長",         name: "岸本悠佑",   title: "株式会社EQUES 北海道支社長",     img: "assets/img/kishimoto-480.jpg" },
     { role: "広報部長",           name: "内藤紗由里", title: "株式会社desiign 代表取締役",     img: "assets/img/naito-480.jpg" },
-    { role: "AIクリエイティブ部長", name: "赤獅子屋",   title: "AIクリエイター",                  img: "assets/img/akajishiya-480.jpg", round: true }
+    { role: "AIクリエイティブ部長", name: "赤獅子屋",   title: "AIクリエイター",                  img: "assets/img/akajishiya-480.jpg", round: true },
+    { role: "ナビゲーター",       name: "アユネオ",   title: "AIクリエイター",                  img: "assets/img/ayuneo-480.jpeg" }
   ],
 
   /* News：上から新しい順。公開済みの出来事だけを有効にし、未来の予定はコメントのまま残す（公開日に date を確定して有効化）

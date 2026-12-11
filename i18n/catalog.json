@@ -4515,6 +4515,16 @@
   "ja": "AIクリエイター"
  },
  {
+  "id": "s1053",
+  "ctx": "assets/js/data.js",
+  "ja": "ナビゲーター"
+ },
+ {
+  "id": "s1054",
+  "ctx": "assets/js/data.js",
+  "ja": "アユネオ"
+ },
+ {
   "id": "s0868",
   "ctx": "assets/js/data.js",
   "ja": "公式サイトを公開しました。作品募集は12月に開始します"
