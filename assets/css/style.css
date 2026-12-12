@@ -868,7 +868,7 @@ a[aria-disabled="true"] { opacity: .5; pointer-events: none; }
 :lang(ko) p, :lang(ko) li, :lang(ko) dd { word-break: keep-all; overflow-wrap: anywhere; }
 :lang(zh-Hans) h1, :lang(zh-Hans) h2, :lang(zh-Hans) h3, :lang(zh-Hans) .h3, :lang(zh-Hans) .gnav__list a, :lang(zh-Hans) .concept .ask, :lang(zh-Hans) .concept__statement { font-family: "Noto Serif SC", "Songti SC", "SimSun", "Noto Serif JP", serif; }
 /* 欧文は和文向けの広い字間を詰める */
-:lang(en) .gnav__list a, :lang(fr) .gnav__list a, :lang(de) .gnav__list a { letter-spacing: 0; font-size: .84rem; }
+:lang(en) .gnav__list a, :lang(fr) .gnav__list a, :lang(es) .gnav__list a, :lang(de) .gnav__list a { letter-spacing: 0; font-size: .84rem; }
 /* 欧文はナビが長いので、ヘッダーの余白と英字ブランド名を詰める */
 html:not(:lang(ja)) .site-header .brand__en { display: none; }
 html:not(:lang(ja)) .site-header__inner { gap: 14px; }
@@ -880,13 +880,13 @@ html:not(:lang(ja)) .gnav__cta .btn--stack .soon-tag { font-size: .62em; }
   html:not(:lang(ja)) .site-header .brand__text { display: none; }
   html:not(:lang(ja)) .gnav, html:not(:lang(ja)) .gnav__list { gap: 12px; }
 }
-:lang(en) h1, :lang(fr) h1, :lang(de) h1, :lang(en) h2, :lang(fr) h2, :lang(de) h2, :lang(en) .h3, :lang(fr) .h3, :lang(de) .h3 { letter-spacing: .04em; }
-:lang(en) .page-hero h1, :lang(fr) .page-hero h1, :lang(de) .page-hero h1 { letter-spacing: .06em; }
-:lang(en) .btn, :lang(fr) .btn, :lang(de) .btn { letter-spacing: .06em; }
-:lang(en) .footer-col h2, :lang(fr) .footer-col h2, :lang(de) .footer-col h2 { letter-spacing: .12em; }
-:lang(en) .concept .ask, :lang(fr) .concept .ask, :lang(de) .concept .ask, :lang(en) .concept__lead, :lang(fr) .concept__lead, :lang(de) .concept__lead { letter-spacing: .04em; line-height: 1.7; }
-:lang(en) .spec dt, :lang(fr) .spec dt, :lang(de) .spec dt { letter-spacing: .06em; }
-@media (max-width: 1100px) { :lang(en) .gnav__list a, :lang(fr) .gnav__list a, :lang(de) .gnav__list a { font-size: .8rem; } }
+:lang(en) h1, :lang(fr) h1, :lang(es) h1, :lang(de) h1, :lang(en) h2, :lang(fr) h2, :lang(es) h2, :lang(de) h2, :lang(en) .h3, :lang(fr) .h3, :lang(es) .h3, :lang(de) .h3 { letter-spacing: .04em; }
+:lang(en) .page-hero h1, :lang(fr) .page-hero h1, :lang(es) .page-hero h1, :lang(de) .page-hero h1 { letter-spacing: .06em; }
+:lang(en) .btn, :lang(fr) .btn, :lang(es) .btn, :lang(de) .btn { letter-spacing: .06em; }
+:lang(en) .footer-col h2, :lang(fr) .footer-col h2, :lang(es) .footer-col h2, :lang(de) .footer-col h2 { letter-spacing: .12em; }
+:lang(en) .concept .ask, :lang(fr) .concept .ask, :lang(es) .concept .ask, :lang(de) .concept .ask, :lang(en) .concept__lead, :lang(fr) .concept__lead, :lang(es) .concept__lead, :lang(de) .concept__lead { letter-spacing: .04em; line-height: 1.7; }
+:lang(en) .spec dt, :lang(fr) .spec dt, :lang(es) .spec dt, :lang(de) .spec dt { letter-spacing: .06em; }
+@media (max-width: 1100px) { :lang(en) .gnav__list a, :lang(fr) .gnav__list a, :lang(es) .gnav__list a, :lang(de) .gnav__list a { font-size: .8rem; } }
 
 /* 言語版：スマホで横はみ出しを起こす要素を折り返し可能にする */
 @media (max-width: 640px) {

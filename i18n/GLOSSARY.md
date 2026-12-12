@@ -131,3 +131,48 @@
 | ＜仮＞／＜調整中＞／＜順次発表＞ | ＜미정＞ / ＜조정 중＞ / ＜순차 발표＞ |
 | 2027年5月4日（火・祝）／1,000円 | 2027년 5월 4일(화·공휴일) / 1,000엔 |
 | 文体 | 존댓말(합쇼체 기본, 안내문은 해요체 가능). 見出し・タグラインは簡潔に。 |
+
+## Español（スペイン語）の固定訳
+
+| 日本語 | Español |
+|---|---|
+| 札幌国際AI映画祭 | Sapporo International AI Film Festival（固有名。説明時は «Festival Internacional de Cine de IA de Sapporo»） |
+| 札幌国際AI映画祭実行委員会 | Comité Ejecutivo del Sapporo International AI Film Festival |
+| 札幌すごいAI会／札幌すごいAIまつり | Sapporo Sugoi AI Kai / Sapporo Sugoi AI Matsuri |
+| 札幌文化芸術劇場 hitaru | Teatro de Artes y Cultura de Sapporo hitaru |
+| 札幌文化芸術交流センター SCARTS | Centro de Intercambio Cultural y Artístico de Sapporo SCARTS |
+| 札幌市民交流プラザ | Sapporo Community Plaza |
+| 劇場 hitaru | el teatro hitaru |
+| SCARTS コート／スタジオA・B／モール | SCARTS Court / Estudios A y B / Mall |
+| ホワイエ | vestíbulo |
+| 理念／プログラム／チケット／作品応募／スポンサー募集／支援者／お知らせ | Filosofía / Programa / Entradas / Convocatoria / Patrocinio / Mecenas / Noticias |
+| 物語を浴びる。創造力を知る。未来を起動する。 | Sumérgete en las historias. Descubre tu creatividad. Enciende el futuro. |
+| 物語を解き放て。魂を揺さぶれ。種火はもう、その手にある。 | Libera tu historia. Estremece el alma. La brasa ya está en tus manos. |
+| 種火／種火ナンバー | brasa / número Brasa |
+| あなたは何を創る？ 見せてくれ。全部見届けるから。 | ¿Qué vas a crear? Muéstranoslo. Lo veremos todo, hasta el final. |
+| 創る力が、誰もにひらかれた。 | El poder de crear se ha abierto a todos. |
+| 祝祭の炎 | la llama de la celebración |
+| 劇場上映・授賞式／セレクション上映／クリエイター講演・トーク／交流会 | Proyección en sala y ceremonia de entrega de premios / Proyección de la selección / Charlas de creadores / Encuentro de networking |
+| 二次選考通過／最終選考通過（ファイナリスト）／一次審査 | Selección oficial / Finalista(s) / primera ronda（選考の工程は segunda ronda de selección / ronda final de selección。ローレル名 Official Selection／Finalist は英語のまま） |
+| グランプリ／審査員特別賞／企業賞／SAPPORO賞／優秀賞 | Gran Premio / Premio del Jurado / Premio de los Patrocinadores / Premio SAPPORO / Premio a la Excelencia |
+| 審査員長／審査員・登壇者 | Presidente del jurado / Jurado y ponentes |
+| 実行委員／実行委員長／広報部長／AIクリエイティブ部長 | Comité Ejecutivo / Presidente / Responsable de Comunicación / Responsable de Creación con IA |
+| 岸本悠佑／内藤紗由里／赤獅子屋 | Yusuke Kishimoto / Sayuri Naito / Akajishiya |
+| 株式会社EQUES 北海道支社長／株式会社desiign 代表取締役 | Director de la sucursal de Hokkaido, EQUES Inc. / Directora general, desiign Inc. |
+| AI駆動開発勉強会 札幌支部 | Grupo de estudio de desarrollo impulsado por IA – sección de Sapporo |
+| プラチナ／ゴールド／シルバー／スポンサー | Platino / Oro / Plata / Patrocinador |
+| クリエイター招聘スポンサー／クリエイター招聘基金 | Patrocinador de invitación de creadores / Fondo de invitación de creadores |
+| スポンサーセッション／クロージングクレジット／ループ上映内CM／ホワイエのブース | Sesión de patrocinador / créditos finales / anuncio en el bucle de proyección / stand en el vestíbulo |
+| ファウンディングサポーター／プレミアムサポーター | Founding Supporter / Premium Supporter |
+| クラウドファンディング／先行支援／先行販売／一般販売 | crowdfunding / apoyo anticipado / preventa / venta general |
+| 劇場入場（指定席）／オンラインアーカイブ／現地フル参加 | Entrada al teatro (asiento numerado) / Archivo en línea / Acceso completo presencial |
+| 通し券／学生券 | pase de día / entrada de estudiante |
+| 応募料／応募締切 | tasa de inscripción / fecha límite de inscripción |
+| 応募規約・制作ガイドライン／本応募規約・ガイドライン | Bases y directrices de producción / las presentes bases y directrices |
+| 主催者／応募者／作品 | la organización / participante / obra |
+| 法的表記／特定商取引法に基づく表記／プライバシーポリシー | Aviso legal / Información conforme a la Ley japonesa de Transacciones Comerciales Especificadas / Política de privacidad |
+| 準備中／12月下旬受付開始予定／12月開始予定 | Próximamente / Apertura a finales de diciembre / A partir de diciembre |
+| ＜仮＞／＜調整中＞／＜順次発表＞ | ＜por confirmar＞ / ＜en coordinación＞ / ＜se anunciará próximamente＞ |
+| 2027年5月4日（火・祝）／1,000円 | 4 de mayo de 2027 (martes, festivo) / 1.000 ¥ |
+| 生成AI／実写／CG／英語字幕の焼き込み | IA generativa / imagen real / CGI / subtítulos en inglés incrustados en la imagen |
+| 文体 | 地域色の薄い国際スペイン語（video, no «vídeo»；ordenador／computadora は避ける）。本文・規約は usted、タグラインや見出しの呼びかけは tú。引用符は « »、疑問符・感嘆符は ¿ ? ¡ ! を両側に。 |

@@ -62,7 +62,7 @@ python3 build.py --check  # 展開漏れがあれば exit 1（コミット前・
 
 partial 内では `{{page}}`（ページID）と、行単位のブロック `{{#only submit,tickets}} … {{/only}}`（列挙ページのみ出力）／`{{#except sponsors}} … {{/except}}`（列挙ページを除外）が使える。応募ページ・チケットページのCTAが外部サイトへ直行する、協賛ページのバーがメール問い合わせ（mailto:info@sugoiai.org）になる、といったページ差はこのブロックで表現している。新しいページを作るときは、既存ページからマーカーごとコピーして `build.py` を実行すればよい。
 
-## 多言語（en／fr／de／zh-hans／ko）
+## 多言語（en／fr／es／de／zh-hans／ko）
 言語版ページ（`en/*.html` など）と `assets/js/i18n/<lang>.js` は **生成物**。直接編集せず、次の手順で更新する。
 
 1. 日本語ページ（ルートの `*.html`）・`data.js`・`site.js` を編集し、`python3 build.py` で partials を反映
@@ -71,7 +71,7 @@ partial 内では `{{page}}`（ページID）と、行単位のブロック `{{#
 4. `python3 tools/i18n.py build` … 言語版ページ、`assets/js/i18n/<lang>.js`、ルートページの hreflang、`sitemap.xml` を生成。未翻訳は日本語のまま出力して件数を表示する
 5. `python3 tools/i18n.py check` … 訳文のタグ・リンクが原文と一致するか検査（CI用。警告があれば exit 1）
 
-翻訳の単位はブロック要素の中身（インラインタグを含む）。`translate="no"` を付けた要素の中は翻訳対象にしない。言語版にだけ出す「本サイトの正文は日本語版です」の注記は `tools/i18n.py` の `LANG_NOTE` が原文で、生成時に全ページのフッターと `<div data-lang-note></div>` を置いた位置（submit 本文）へ入る（日本語ページには出ない）。`mailto:` の件名は日本語のまま書けば、`ja.json` に件名が載り、生成時に各言語の訳へ差し替わる。英独仏では `<span class="nb">` を生成時に外す。JS が描画する文字列（役職・ニュース・ティア名など）は `site.js` の `t()` が `window.SAIFF_I18N` で置き換える。言語版は `config.js` の `currentLocale` をページ側で上書きし、アセットは `../assets/` を参照する。
+翻訳の単位はブロック要素の中身（インラインタグを含む）。`translate="no"` を付けた要素の中は翻訳対象にしない。言語版にだけ出す「本サイトの正文は日本語版です」の注記は `tools/i18n.py` の `LANG_NOTE` が原文で、生成時に全ページのフッターと `<div data-lang-note></div>` を置いた位置（submit 本文）へ入る（日本語ページには出ない）。`mailto:` の件名は日本語のまま書けば、`ja.json` に件名が載り、生成時に各言語の訳へ差し替わる。英仏西独では `<span class="nb">` を生成時に外す。JS が描画する文字列（役職・ニュース・ティア名など）は `site.js` の `t()` が `window.SAIFF_I18N` で置き換える。言語版は `config.js` の `currentLocale` をページ側で上書きし、アセットは `../assets/` を参照する。
 
 ## 運用で触るのは基本この2ファイル
 
@@ -165,7 +165,7 @@ HTML側の仕組み：`data-show="1 2"` を付けた要素は、そのフェー�
 | 項目 | 状態 |
 |---|---|
 | SSG（Astro推奨） | **素の HTML/CSS/JS に変更**（ユーザー判断）。共通パーツ（head共通・ヘッダー・フッター・モバイルCTAバー）は `partials/` に1か所で持ち、`python3 build.py` で全11ページに展開する（下記「共通パーツの編集」） |
-| 6言語展開 | ja に加え en／fr／de／zh-hans／ko を公開。言語版は `tools/i18n.py` が日本語ページから生成する（下記「多言語」） |
+| 7言語展開 | ja に加え en／fr／es／de／zh-hans／ko を公開。言語版は `tools/i18n.py` が日本語ページから生成する（下記「多言語」） |
 | 言語の追加手順 | `tools/i18n.py` の `LOCALES` に追加 → `extract` → `i18n/<lang>.json` を用意 → `build`。`config.js` の `locales` にも追加する |
 | 映像埋め込みの lite-embed | モーダル内は予告編プレースホルダーのみ（実URL確定後に実装） |
 | Git連携CMS | 未導入（データは `data.js` を直接編集） |

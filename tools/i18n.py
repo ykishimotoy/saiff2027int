@@ -29,6 +29,7 @@ SITE = "https://www.sapporo-ai.com/"
 LOCALES = {
     "en": {"lang": "en", "og": "en_US", "label": "English"},
     "fr": {"lang": "fr", "og": "fr_FR", "label": "Français"},
+    "es": {"lang": "es", "og": "es_ES", "label": "Español"},
     "de": {"lang": "de", "og": "de_DE", "label": "Deutsch"},
     "zh-hans": {"lang": "zh-Hans", "og": "zh_CN", "label": "简体中文"},
     "ko": {"lang": "ko", "og": "ko_KR", "label": "한국어"},
