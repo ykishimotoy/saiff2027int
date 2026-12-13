@@ -9,7 +9,7 @@
 3. **文字列の構造を保つ**：`＜仮・調整中＞` のような山括弧のプレースホルダーは `＜TBC – under coordination＞` のように山括弧を残して中身を訳す。`／` `｜` `―` `→` `✓` `↗` `✉` などの記号は、西洋語では ` / `, ` | `, ` — `, `→` に置き換えてよい（意味が同じなら）。
 4. **JSON として有効**であること。キーは id（例 `"s0001"`）、値は文字列。`"` は `\"` にエスケープ。881 entries すべてに値を入れる（空文字にしない）。
 5. **文体**：映画祭の公式サイト。格調があり、熱量のあるコピーライティング。見出しやタグラインは直訳より「同じ力を持つ表現」を優先。本文は丁寧だが堅苦しくない。フランス語は vouvoiement、ドイツ語は Sie。中国語（简体）は「您」を基本に、見出しは簡潔に。
-6. 長さ：ナビやボタンのラベル（`<a href="about.html">理念</a>` 等）は短く。ボタン内の2段目（`<span class="soon-tag">12月下旬受付開始予定</span>`）も短く。
+6. 長さ：ナビやボタンのラベル（`<a href="about.html">紹介</a>` 等）は短く。ボタン内の2段目（`<span class="soon-tag">12月下旬受付開始予定</span>`）も短く。
 7. 日付・金額の表記は各言語の慣習に（英：May 4, 2027 (Tue, holiday) / ¥1,000 ／ 仏：4 mai 2027 (mar., jour férié) / 1 000 ¥ ／ 独：4. Mai 2027 (Di., Feiertag) / 1.000 ¥ ／ 中：2027年5月4日（周二·节假日）/ 1,000日元）。
 8. 「Second Selection／Final Selection」は使わない（2026-12 改定）。段階名は Official Selection（二次選考通過）／Finalist（最終選考通過）。部門名「メインセレクション／Main Selection」は別物なのでそのまま。
 9. `mailto:` の href は原文どおり残す（件名は別 id で訳し、生成時に差し替わる）。
@@ -29,7 +29,7 @@
 | 劇場 hitaru | the hitaru theater | le théâtre hitaru | das Theater hitaru | hitaru 剧场 |
 | SCARTS コート／スタジオA・B／モール | SCARTS Court / Studio A & B / Mall | SCARTS Court / Studios A et B / Mall | SCARTS Court / Studio A & B / Mall | SCARTS 中庭（Court）/ 工作室A·B / 商业街（Mall） |
 | ホワイエ | foyer | foyer | Foyer | 前厅 |
-| 理念（ナビ） | Philosophy | Philosophie | Leitbild | 理念 |
+| 紹介（ナビ）／映画祭について（about の見出し・タイトル） | About / About the Festival | À propos / À propos du festival | Das Festival / Über das Festival | 关于 / 关于电影节 |
 | プログラム | Program | Programme | Programm | 节目 |
 | チケット | Tickets | Billets | Tickets | 门票 |
 | 作品応募 | Call for Entries | Appel à films | Einreichung | 作品征集 |
@@ -87,7 +87,6 @@
 | 12月開始予定 | Opens in December | En décembre | Ab Dezember | 预计12月开始 |
 | ＜仮＞／＜調整中＞／＜順次発表＞ | ＜TBC＞ / ＜under coordination＞ / ＜to be announced＞ | ＜à confirmer＞ / ＜en cours＞ / ＜annonce à venir＞ | ＜vorläufig＞ / ＜in Abstimmung＞ / ＜wird bekannt gegeben＞ | ＜暂定＞ / ＜调整中＞ / ＜陆续公布＞ |
 | 2027年5月4日（火・祝） | May 4, 2027 (Tue, national holiday) | 4 mai 2027 (mardi, jour férié) | 4. Mai 2027 (Di., Feiertag) | 2027年5月4日（周二·节假日） |
-| 日本語・英語の2言語字幕 | Japanese and English subtitles | sous-titres japonais et anglais | japanische und englische Untertitel | 日英双语字幕 |
 
 ## 参考
 
@@ -106,7 +105,7 @@
 | 札幌市民交流プラザ | 삿포로 시민교류플라자 |
 | SCARTS コート／スタジオA・B／モール | SCARTS 코트 / 스튜디오 A·B / 몰 |
 | ホワイエ | 로비(포이어) |
-| 理念／プログラム／チケット／作品応募／スポンサー募集／支援者／お知らせ | 이념 / 프로그램 / 티켓 / 작품 공모 / 스폰서 모집 / 후원자 / 공지 |
+| 紹介／プログラム／チケット／作品応募／スポンサー募集／支援者／お知らせ | 소개（about の見出しは 영화제 소개） / 프로그램 / 티켓 / 작품 공모 / 스폰서 모집 / 후원자 / 공지 |
 | 物語を浴びる。創造力を知る。未来を起動する。 | 이야기에 흠뻑 젖다. 창조력을 알다. 미래를 시동하다. |
 | 物語を解き放て。魂を揺さぶれ。種火はもう、その手にある。 | 이야기를 풀어놓아라. 영혼을 흔들어라. 불씨는 이미 당신 손안에 있다. |
 | 種火／種火ナンバー | 불씨 / 불씨 번호 |
@@ -145,7 +144,7 @@
 | 劇場 hitaru | el teatro hitaru |
 | SCARTS コート／スタジオA・B／モール | SCARTS Court / Estudios A y B / Mall |
 | ホワイエ | vestíbulo |
-| 理念／プログラム／チケット／作品応募／スポンサー募集／支援者／お知らせ | Filosofía / Programa / Entradas / Convocatoria / Patrocinio / Mecenas / Noticias |
+| 紹介／プログラム／チケット／作品応募／スポンサー募集／支援者／お知らせ | Acerca de（about の見出しは Acerca del festival） / Programa / Entradas / Convocatoria / Patrocinio / Mecenas / Noticias |
 | 物語を浴びる。創造力を知る。未来を起動する。 | Sumérgete en las historias. Descubre tu creatividad. Enciende el futuro. |
 | 物語を解き放て。魂を揺さぶれ。種火はもう、その手にある。 | Libera tu historia. Estremece el alma. La brasa ya está en tus manos. |
 | 種火／種火ナンバー | brasa / número Brasa |
