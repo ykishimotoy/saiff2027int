@@ -65,7 +65,6 @@
 | 株式会社desiign 代表取締役 | CEO, desiign Inc. | PDG, desiign Inc. | Geschäftsführerin, desiign Inc. | desiign株式会社 代表董事 |
 | AI駆動開発勉強会 札幌支部 | AI-Driven Development Study Group, Sapporo Chapter | Groupe d'étude du développement piloté par l'IA – section de Sapporo | Studiengruppe für KI-gestützte Entwicklung – Sektion Sapporo | AI驱动开发学习会 札幌分部 |
 | プラチナ／ゴールド／シルバー／スポンサー（プラン名） | Platinum / Gold / Silver / Sponsor | Platine / Or / Argent / Sponsor | Platin / Gold / Silber / Sponsor | 白金 / 黄金 / 白银 / 赞助商 |
-| クリエイター招聘スポンサー／クリエイター招聘基金 | Creator Invitation Sponsor / Creator Invitation Fund | Sponsor d'invitation des créateurs / Fonds d'invitation des créateurs | Creator-Einladungssponsor / Creator-Einladungsfonds | 创作者邀请赞助商 / 创作者邀请基金 |
 | スポンサーセッション | Sponsor Session | Session sponsor | Sponsor-Session | 赞助商专场 |
 | クロージングクレジット | closing credits | générique de clôture | Abspann (Closing Credits) | 片尾致谢字幕 |
 | ループ上映内CM | commercial within the screening loop | spot publicitaire dans la boucle de projection | Werbespot in der Vorführschleife | 循环放映中的广告 |
@@ -119,7 +118,6 @@
 | 株式会社EQUES 北海道支社長／株式会社desiign 代表取締役 | EQUES 주식회사 홋카이도 지사장 / desiign 주식회사 대표이사 |
 | AI駆動開発勉強会 札幌支部 | AI 주도 개발 스터디 삿포로 지부 |
 | プラチナ／ゴールド／シルバー／スポンサー | 플래티넘 / 골드 / 실버 / 스폰서 |
-| クリエイター招聘スポンサー／クリエイター招聘基金 | 크리에이터 초청 스폰서 / 크리에이터 초청 기금 |
 | スポンサーセッション／クロージングクレジット／ループ上映内CM／ホワイエのブース | 스폰서 세션 / 클로징 크레딧 / 루프 상영 내 광고 / 로비 부스 |
 | ファウンディングサポーター／プレミアムサポーター | 파운딩 서포터 / 프리미엄 서포터 |
 | クラウドファンディング／先行支援／先行販売／一般販売 | 크라우드펀딩 / 선행 후원 / 선행 판매 / 일반 판매 |
@@ -160,7 +158,6 @@
 | 株式会社EQUES 北海道支社長／株式会社desiign 代表取締役 | Director de la sucursal de Hokkaido, EQUES Inc. / Directora general, desiign Inc. |
 | AI駆動開発勉強会 札幌支部 | Grupo de estudio de desarrollo impulsado por IA – sección de Sapporo |
 | プラチナ／ゴールド／シルバー／スポンサー | Platino / Oro / Plata / Patrocinador |
-| クリエイター招聘スポンサー／クリエイター招聘基金 | Patrocinador de invitación de creadores / Fondo de invitación de creadores |
 | スポンサーセッション／クロージングクレジット／ループ上映内CM／ホワイエのブース | Sesión de patrocinador / créditos finales / anuncio en el bucle de proyección / stand en el vestíbulo |
 | ファウンディングサポーター／プレミアムサポーター | Founding Supporter / Premium Supporter |
 | クラウドファンディング／先行支援／先行販売／一般販売 | crowdfunding / apoyo anticipado / preventa / venta general |

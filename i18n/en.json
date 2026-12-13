@@ -1075,7 +1075,7 @@
  "s1074": "<a class=\"btn btn--ghost\" href=\"guideline.html\">Read the Production Guidelines</a>",
  "s1075": "<a href=\"guideline.html\">Entry Rules and Production Guidelines</a>",
  "s1076": "<strong>After the festival, award-winning films (all awards, including the Excellence Award) are released in full, free of charge, on the official YouTube channel and elsewhere.</strong> They are released to the public after a limited release for crowdfunding supporters (one week, starting the day after the festival). For the scope of the license, see <a href=\"guideline.html#rights-use\">Entry Rules and Production Guidelines 04</a>.",
- "s1077": "Submitted films must comply with the <strong>Entry Rules and Production Guidelines</strong>. By submitting, you are deemed to have accepted their terms. Please read them before you submit.",
+ "s1077": "Submitted films must comply with the <strong>Entry Rules and Production Guidelines</strong>. By submitting, you are deemed to have accepted their terms. Please be sure to read them before you submit.",
  "s1078": "<a class=\"btn btn--ghost\" href=\"guideline.html\">Read the Entry Rules and Production Guidelines</a>",
  "s1079": "Entry Rules and Production Guidelines | Sapporo International AI Film Festival",
  "s1080": "Sapporo International AI Film Festival 2027 Entry Rules and Production Guidelines (December 2026 edition): entry rules, use of AI and subtitles, legal compliance, copyright and rights, license for screening and streaming, privacy, prohibited content, transparency, organizer decisions, and general provisions.",
@@ -1164,5 +1164,11 @@
  "s1163": "October 12, 2026: Published",
  "s1164": "December 11, 2026: Revised (December 2026 edition)",
  "s1165": "December 12, 2026: Revised",
- "s1166": "December 13, 2026: Revised"
+ "s1166": "December 13, 2026: Revised",
+ "s1167": "Official Selection filmmakers and Finalists receive invitation tickets to the theater screening, the talks, and the Networking Reception. All travel and stay costs are their own responsibility.",
+ "s1168": "The Grand Prix and other awards are announced at the awards ceremony on this day. Official Selection filmmakers and Finalists receive invitation tickets to the theater screening, the talks, and the Networking Reception. All travel and stay costs are their own responsibility. Whether or not you attend has no effect on selection or awards.",
+ "s1170": "Official Selection filmmakers and Finalists receive invitation tickets to the theater screening, the talks, and the Networking Reception. All travel and stay costs are their own responsibility.<br>The organizer does not issue letters of invitation, letters of guarantee, or similar documents for visa applications. On request, we issue a letter in English certifying the selection.<br>Whether or not you attend has no effect on selection or awards.",
+ "s1169": "Early supporters (CAMPFIRE Full Access, 50 seats) and invited guests only. Not available in general sale. Official Selection and Finalist creators, jury members, speakers, and sponsoring companies attend.",
+ "s1171": "Official Selection and Finalist creators, jury members, speakers, and sponsoring companies mingle in the same venue. The Sponsor Prizes are presented at the awards ceremony in the theater.",
+ "s1172": "Creators from around the world whose films pass the second-round or final-round selection (Official Selection and Finalists) receive invitation tickets to the theater screening, the talks, and the Networking Reception. The people gathered here are those who have taken a film all the way to completion using AI. The Networking Reception, the booths in the theater foyer, the Sponsor Session. Whether you're hiring, commissioning, or co-creating, you'll meet people who speak your language, all on the same day."
 }

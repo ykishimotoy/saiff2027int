@@ -61,7 +61,6 @@ window.SAIFF_DATA = {
     // 文字だけのクレジット（ロゴなし）。{ credit: 肩書き, name: 名義 } で太字の1行として表示される
     { credit: "後援", name: "札幌市" }
     /*
-    { tier: "Creator Invitation Sponsors", items: ["協賛企業ロゴ＜仮＞"] },
     { tier: "Support / 後援・協力", items: ["後援団体ロゴ＜仮＞", "後援団体ロゴ＜仮＞", "協力団体ロゴ＜仮＞"] }
     */
   ]
