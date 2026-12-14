@@ -1780,9 +1780,39 @@
   "ja": "流れ"
  },
  {
-  "id": "s0338",
-  "ctx": "program.html <dd>",
-  "ja": "ファイナリスト作品の上映 → クロージングクレジット（協賛企業・支援者の名前）→ 授賞式"
+  "id": "s1182",
+  "ctx": "program.html <li>",
+  "ja": "ファイナリスト作品の上映 パート1"
+ },
+ {
+  "id": "s1176",
+  "ctx": "program.html <li>",
+  "ja": "インキュベーションコンテンツ"
+ },
+ {
+  "id": "s1183",
+  "ctx": "program.html <li>",
+  "ja": "ファイナリスト作品の上映 パート2"
+ },
+ {
+  "id": "s1181",
+  "ctx": "program.html <li>",
+  "ja": "特別上映（主催者作品・審査対象外）"
+ },
+ {
+  "id": "s1179",
+  "ctx": "program.html <li>",
+  "ja": "クロージングクレジット（協賛企業・支援者の名前）"
+ },
+ {
+  "id": "s0585",
+  "ctx": "program.html <li>",
+  "ja": "授賞式"
+ },
+ {
+  "id": "s1180",
+  "ctx": "program.html <p>",
+  "ja": "※プログラムの内容は変更の可能性があります"
  },
  {
   "id": "s0339",
@@ -2983,11 +3013,6 @@
   "id": "s0910",
   "ctx": "sponsors.html <td>",
   "ja": "◎<br><span class=\"small\">（30秒以内）</span>"
- },
- {
-  "id": "s0585",
-  "ctx": "sponsors.html <th>",
-  "ja": "授賞式"
  },
  {
   "id": "s0586",
