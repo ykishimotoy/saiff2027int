@@ -23,7 +23,7 @@ window.SAIFF = {
   /* 作品応募の受付状態（フェーズとは独立）
      "soon"   … 受付開始前（12月下旬の受付開始まで）。応募ボタンはグレーアウトし「12月下旬受付開始予定」と表示
      "open"   … 受付中。応募ボタンが FilmFreeway（ext.submit）へ直行する。FilmFreeway 承認後に切り替える
-     "closed" … 締切後（日本時間 2027-03-01 16:59 以降）
+     "closed" … 締切後（日本時間 2027-02-28 16:59 以降）
      HTML側は data-submit="soon|on|off"（open→on、closed→off）。各HTMLの <html data-submit> は python3 build.py がこの値から書き換える */
   submissions: "soon",
 
@@ -39,7 +39,7 @@ window.SAIFF = {
   dates: {
     festival: "2027-05-04T10:00:00+09:00",        // 開催日（確定）。10:00＝セレクション上映開始（SCARTS）。劇場開場は 11:30、上映・授賞式は 12:00〜
     crowdfundingEnd: "2027-01-31T23:59:59+09:00", // CAMPFIRE 先行支援の終了
-    submitDeadline: "2027-02-28T23:59:59-08:00"   // 応募締切（2027年2月28日 日 23:59 PT＝日本時間 3月1日 16:59）
+    submitDeadline: "2027-02-27T23:59:59-08:00"   // 応募締切（日本時間 2027年2月28日 日 16:59＝2月27日 土 23:59 PT）
   },
 
   /* ---- 外部サービス（CVはすべて外部。サイトは説得と送客に専念） ----

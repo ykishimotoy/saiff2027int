@@ -30,7 +30,7 @@ window.SAIFF_DATA = {
      カテゴリ：お知らせ／応募／チケット／プログラム／クラウドファンディング（進捗は随時追加） */
   news: [
     /* ▼ 2026-12-xx FilmFreeway 承認後：Submit ボタン有効化・作品募集の本格開始（config.js submissions を "open" に）
-    { date: "2026-11-XX", cat: "応募", title: "FilmFreeway での作品応募を受け付けています", body: "応募窓口は FilmFreeway です。応募料は$10。1応募者（個人またはチーム）につき2本まで。応募締切は2027年2月28日（日）23:59 PT（日本時間 3月1日 16:59）。", link: "submit.html", linkLabel: "応募要項へ" },
+    { date: "2026-11-XX", cat: "応募", title: "FilmFreeway での作品応募を受け付けています", body: "応募窓口は FilmFreeway です。応募料は$10。1応募者（個人またはチーム）につき2本まで。応募締切は2027年2月28日（日）16:59 JST（日本時間）／2月27日（土）23:59 PT（太平洋時間）。", link: "submit.html", linkLabel: "応募要項へ" },
     */
     /* ▼ クラウドファンディング進捗（随時。達成率・支援者数・ストレッチ達成などを短く）
     { date: "2026-11-XX", cat: "クラウドファンディング", title: "先行支援が○○人・○○万円に達しました", body: "ご支援ありがとうございます。支援者の皆さまは種火ナンバーとともに支援者紹介ページに掲載しています。", link: "supporters.html", linkLabel: "支援者紹介へ" },
