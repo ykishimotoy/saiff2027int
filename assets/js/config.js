@@ -25,7 +25,7 @@ window.SAIFF = {
      "open"   … 受付中。応募ボタンが FilmFreeway（ext.submit）へ直行する。FilmFreeway 承認後に切り替える
      "closed" … 締切後（日本時間 2027-02-28 16:59 以降）
      HTML側は data-submit="soon|on|off"（open→on、closed→off）。各HTMLの <html data-submit> は python3 build.py がこの値から書き換える */
-  submissions: "soon",
+  submissions: "open",
 
   /* セレクション上映（二次選考通過作品の SCARTS での無料上映）の掲載フラグ
      二次選考通過作品の SCARTS 上映は確定（2026-10-12）のため true。各HTMLの <html data-selection="on"> と揃える（JS無効時の表示用）
@@ -45,7 +45,7 @@ window.SAIFF = {
   /* ---- 外部サービス（CVはすべて外部。サイトは説得と送客に専念） ----
      HTML側は <a data-ext="キー"> と書く。URLはここで一元管理し、UTMも自動付与される */
   ext: {
-    submit:       "",                                   // ★作品応募（FilmFreeway）のリンク先はここ1か所。空＝ボタンは押せない状態。リスティング公開後に実URLを入れ、submissions を "open" にして python3 build.py → python3 tools/i18n.py build（README「FilmFreeway 公開時の差し替え手順」）
+    submit:       "https://filmfreeway.com/SapporoAIFilmFestival",                                 // ★作品応募（FilmFreeway）のリンク先はここ1か所。空＝ボタンは押せない状態。リスティング公開後に実URLを入れ、submissions を "open" にして python3 build.py → python3 tools/i18n.py build（README「FilmFreeway 公開時の差し替え手順」）
     discord:      "https://discord.gg/Ve2tQeN7cw",       // クリエイター向け Discord 招待（確定）
     crowdfunding: "https://camp-fire.jp/projects/989102/view", // 先行支援（CAMPFIRE プロジェクトページ。2026/12〜2027/1）。確定（2026-12-06 公開）
     tickets:      "",                                   // 一般販売（teket イベントページ。2027年1月下旬から）。URL未確定のため空＝ボタンは押せない状態

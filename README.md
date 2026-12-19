@@ -80,7 +80,7 @@ partial 内では `{{page}}`（ページID）と、行単位のブロック `{{#
 |---|---|
 | `phase` | **手動フェーズフラグ**（0 ティザー／1 応募受付／2 チケット販売／3 会期中／4 アーカイブ）。Hero主CTA・カウントダウン対象・ナビ・各LPの表示ブロック・公開ページが一括で切り替わる。現在 **2** |
 | `ticketSale` | チケット販売状態。`"off"`（販売前：「先行販売の通知を受け取る」）／`"presale"`（先行販売＝CAMPFIRE：「チケット先行販売／CAMPFIREで受付中」。ヘッダー・固定CTAバー・各ページの販売ボタンがすべて CAMPFIRE `ext.crowdfunding` へ直行。2026-12-06 解禁）／`"general"`（一般販売＝teket：「チケットを買う」）。常時CTA・/tickets の購入導線が一括で切り替わる。現在 **presale** |
-| `submissions` | 応募受付状態（フェーズと独立）。`"soon"`（受付開始前：応募ボタンはグレーアウトし「12月下旬受付開始予定」。12月の受付開始まで）／`"open"`（受付中：ボタンが FilmFreeway へ直行）／`"closed"`（締切後）。HTML側は `data-submit="soon|on|off"`。現在 **soon**。各HTMLの `<html data-phase／data-tickets／data-submit／data-selection>`（JS無効時用）は `python3 build.py` が config.js の値から書き換える |
+| `submissions` | 応募受付状態（フェーズと独立）。`"soon"`（受付開始前：応募ボタンはグレーアウトし「12月下旬受付開始予定」。12月の受付開始まで）／`"open"`（受付中：ボタンが FilmFreeway へ直行）／`"closed"`（締切後）。HTML側は `data-submit="soon|on|off"`。現在 **open**（2026-12-19 受付開始）。各HTMLの `<html data-phase／data-tickets／data-submit／data-selection>`（JS無効時用）は `python3 build.py` が config.js の値から書き換える |
 | `selectionScreening` | セレクション上映（二次選考通過作品の SCARTS コート無料上映）の掲載フラグ。上映は確定したため `true`（2026-10-12）。各HTMLの `<html data-selection="on">` と揃えてある。HTML側は `data-selection="on"`（掲載時に出す）／`"off"`（非掲載のときだけ出す） |
 | `dates` | 開催日（確定・カウントダウンは劇場開場 11:30）、応募締切（確定：2027-02-28 16:59 JST（2/27 23:59 PT）。2026-12-13 に 3/31 から変更）、クラファン終了（2027-01-31） |
 | `ext` | 外部サービスURLの一元管理（応募＝FilmFreeway `submit`。応募ボタンの静的な href も `python3 build.py` がこの値から書き換える／CAMPFIRE `crowdfunding`／teket `tickets`／Tally／TimeRex／SNS…すべて＜仮＞。実URL確定後に差し替え）。HTML側は `<a data-ext="キー">`。UTMは自動付与 |
