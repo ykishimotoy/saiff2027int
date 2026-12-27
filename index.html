@@ -183,6 +183,7 @@
           <span class="countdown__unit"><b data-m>--</b>分</span>
           <span class="countdown__unit"><b data-s>--</b>秒</span>
         </div>
+        <!-- 開幕までのカウントダウン：一時的に非表示（後日復活させる。このコメントを外すだけでよい）
         <div class="countdown countdown--inline" data-show="2" data-countdown="festival" role="timer" aria-label="開幕までの残り時間">
           <span class="countdown__label">開幕まで</span>
           <span class="countdown__unit"><b data-d>--</b>日</span>
@@ -190,6 +191,25 @@
           <span class="countdown__unit"><b data-m>--</b>分</span>
           <span class="countdown__unit"><b data-s>--</b>秒</span>
         </div>
+        -->
+        <!-- 応募状況（タップで国・地域の内訳が開く）。数字の原本は SUBMISSIONS.md。更新するときは、合計・国と地域の数・日付・内訳の4か所を直す -->
+        <details class="entries__box" id="entries" data-show="2">
+          <summary><span class="entries__head"><span class="entries__meta"><span class="entries__label">応募数</span><span class="entries__asof">2026年12月28日時点</span></span><span class="entries__fig"><span class="nb"><b>43</b>作品</span><i aria-hidden="true">／</i><span class="nb"><b>12</b>の国・地域から</span></span></span><span class="entries__more"><span class="entries__more-open">国・地域の内訳を見る</span><span class="entries__more-close">内訳を閉じる</span></span></summary>
+          <ul class="entries__list">
+            <li><span>日本</span><b>17</b></li>
+            <li><span>台湾</span><b>5</b></li>
+            <li><span>アメリカ</span><b>3</b></li>
+            <li><span>エジプト</span><b>3</b></li>
+            <li><span>中国</span><b>3</b></li>
+            <li><span>韓国</span><b>3</b></li>
+            <li><span>イラン</span><b>2</b></li>
+            <li><span>ジョージア</span><b>2</b></li>
+            <li><span>ドイツ</span><b>2</b></li>
+            <li><span>プエルトリコ</span><b>1</b></li>
+            <li><span>イタリア</span><b>1</b></li>
+            <li><span>スペイン</span><b>1</b></li>
+          </ul>
+        </details>
         <div class="btn-row btn-row--center" data-show="2">
           <a class="btn btn--primary btn--lg btn--stack" data-sale="off" href="tickets.html">チケット先行販売<span class="soon-tag">12月開始予定</span></a>
           <a class="btn btn--primary btn--lg btn--stack" data-sale="presale" data-ext="crowdfunding" data-target="audience" data-pos="hero" href="https://camp-fire.jp/projects/989102/view">チケット先行販売<span class="soon-tag">CAMPFIREで受付中</span></a>

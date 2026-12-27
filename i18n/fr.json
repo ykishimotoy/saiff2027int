@@ -1266,5 +1266,22 @@
  "s1267": "Une semaine après l'ouverture des candidatures, nous avons reçu 32 films de 11 pays au 25 décembre. Merci à toutes et à tous. Les candidatures sont ouvertes jusqu'au samedi 27 février 2027, 23:59 PT (heure du Pacifique) / dimanche 28 février, 16:59 JST (heure du Japon).",
  "s1268": "Soumettre un film",
  "s1269": "L'appel à films est ouvert sur FilmFreeway",
- "s1270": "Nous lançons un appel mondial à des films de 3 à 15 minutes utilisant, ne serait-ce qu'en partie, des images générées par IA. Les candidatures se font sur FilmFreeway ; les frais d'inscription sont de $10, avec deux films au maximum par candidat (personne ou équipe). Date limite de candidature : samedi 27 février 2027, 23:59 PT (heure du Pacifique) / dimanche 28 février, 16:59 JST (heure du Japon)."
+ "s1270": "Nous lançons un appel mondial à des films de 3 à 15 minutes utilisant, ne serait-ce qu'en partie, des images générées par IA. Les candidatures se font sur FilmFreeway ; les frais d'inscription sont de $10, avec deux films au maximum par candidat (personne ou équipe). Date limite de candidature : samedi 27 février 2027, 23:59 PT (heure du Pacifique) / dimanche 28 février, 16:59 JST (heure du Japon).",
+ "s1271": "Films reçus à ce jour",
+ "s1272": "<span class=\"entries__head\"><span class=\"entries__meta\"><span class=\"entries__en\" translate=\"no\">Entries so far</span><span class=\"entries__asof\">Au 28 décembre 2026</span></span><span class=\"entries__fig\"><span class=\"nb\"><b>43</b> films</span><i aria-hidden=\"true\">/</i><span class=\"nb\"><b>12</b> pays et régions</span></span></span><span class=\"entries__more\"><span class=\"entries__more-open\">Voir le détail</span><span class=\"entries__more-close\">Masquer le détail</span></span>",
+ "s1273": "<span>Japon</span><b>17</b>",
+ "s1274": "<span>Taïwan</span><b>5</b>",
+ "s1275": "<span>États-Unis</span><b>3</b>",
+ "s1276": "<span>Égypte</span><b>3</b>",
+ "s1277": "<span>Chine</span><b>3</b>",
+ "s1278": "<span>Corée du Sud</span><b>3</b>",
+ "s1279": "<span>Iran</span><b>2</b>",
+ "s1280": "<span>Géorgie</span><b>2</b>",
+ "s1281": "<span>Allemagne</span><b>2</b>",
+ "s1282": "<span>Porto Rico</span><b>1</b>",
+ "s1283": "<span>Italie</span><b>1</b>",
+ "s1284": "<span>Espagne</span><b>1</b>",
+ "s1285": "<span class=\"entries__head\"><span class=\"entries__meta\"><span class=\"entries__label\">Films reçus</span><span class=\"entries__asof\">Au 28 décembre 2026</span></span><span class=\"entries__fig\"><span class=\"nb\"><b>43</b> films</span><i aria-hidden=\"true\">/</i><span class=\"nb\"><b>12</b> pays et régions</span></span></span><span class=\"entries__more\"><span class=\"entries__more-open\">Voir le détail</span><span class=\"entries__more-close\">Masquer le détail</span></span>",
+ "s1286": "43 films reçus de 12 pays et régions à ce jour",
+ "s1287": "Au 28 décembre, nous avons reçu 43 films de 12 pays et régions. Merci à toutes et à tous. Les candidatures sont ouvertes jusqu'au samedi 27 février 2027, 23:59 PT (heure du Pacifique) / dimanche 28 février, 16:59 JST (heure du Japon)."
 }

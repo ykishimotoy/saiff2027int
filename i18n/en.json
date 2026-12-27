@@ -1268,5 +1268,22 @@
  "s1267": "One week after entries opened, we have received 32 films from 11 countries as of December 25. Thank you. Entries are open until February 27, 2027 (Sat), 23:59 PT (Pacific Time) / February 28 (Sun), 16:59 JST (Japan Time).",
  "s1268": "Submit your film",
  "s1269": "Call for entries now open on FilmFreeway",
- "s1270": "We are calling for films of 3 to 15 minutes from around the world that use AI-generated footage, even in part. Entries are accepted on FilmFreeway; the entry fee is $10, with up to two films per entrant (individual or team). The entry deadline is February 27, 2027 (Sat), 23:59 PT (Pacific Time) / February 28 (Sun), 16:59 JST (Japan Time)."
+ "s1270": "We are calling for films of 3 to 15 minutes from around the world that use AI-generated footage, even in part. Entries are accepted on FilmFreeway; the entry fee is $10, with up to two films per entrant (individual or team). The entry deadline is February 27, 2027 (Sat), 23:59 PT (Pacific Time) / February 28 (Sun), 16:59 JST (Japan Time).",
+ "s1271": "Entries so far",
+ "s1272": "<span class=\"entries__head\"><span class=\"entries__meta\"><span class=\"entries__en\" translate=\"no\">Entries so far</span><span class=\"entries__asof\">As of December 28, 2026</span></span><span class=\"entries__fig\"><span class=\"nb\"><b>43</b> films</span><i aria-hidden=\"true\">/</i><span class=\"nb\"><b>12</b> countries &amp; regions</span></span></span><span class=\"entries__more\"><span class=\"entries__more-open\">See the breakdown</span><span class=\"entries__more-close\">Hide the breakdown</span></span>",
+ "s1273": "<span>Japan</span><b>17</b>",
+ "s1274": "<span>Taiwan</span><b>5</b>",
+ "s1275": "<span>United States</span><b>3</b>",
+ "s1276": "<span>Egypt</span><b>3</b>",
+ "s1277": "<span>China</span><b>3</b>",
+ "s1278": "<span>South Korea</span><b>3</b>",
+ "s1279": "<span>Iran</span><b>2</b>",
+ "s1280": "<span>Georgia</span><b>2</b>",
+ "s1281": "<span>Germany</span><b>2</b>",
+ "s1282": "<span>Puerto Rico</span><b>1</b>",
+ "s1283": "<span>Italy</span><b>1</b>",
+ "s1284": "<span>Spain</span><b>1</b>",
+ "s1285": "<span class=\"entries__head\"><span class=\"entries__meta\"><span class=\"entries__label\">Entries so far</span><span class=\"entries__asof\">As of December 28, 2026</span></span><span class=\"entries__fig\"><span class=\"nb\"><b>43</b> films</span><i aria-hidden=\"true\">/</i><span class=\"nb\"><b>12</b> countries &amp; regions</span></span></span><span class=\"entries__more\"><span class=\"entries__more-open\">See the breakdown</span><span class=\"entries__more-close\">Hide the breakdown</span></span>",
+ "s1286": "43 entries from 12 countries and regions so far",
+ "s1287": "We have received 43 films from 12 countries and regions as of December 28. Thank you. Entries are open until February 27, 2027 (Sat), 23:59 PT (Pacific Time) / February 28 (Sun), 16:59 JST (Japan Time)."
 }

@@ -17,7 +17,7 @@ python3 -m http.server 8765   # → http://127.0.0.1:8765/
 ```
 build.py        共通パーツ展開スクリプト（partials/ → 各HTML）
 partials/       共通パーツの原本（head-assets／header／footer／cta-bar）
-index.html      トップ（振り分けハブ）：Hero／コンセプト短文／3分岐カード／映画祭の構造／#crowdfunding クラファン導線／開催概要／審査員／News／スポンサー／#follow（X・Discord）
+index.html      トップ（振り分けハブ）：Hero（応募締切カウントダウン／#entries 応募状況＝タップで国・地域の内訳。数字の原本は SUBMISSIONS.md／開幕カウントダウンはコメントアウト中）／コンセプト短文／3分岐カード／映画祭の構造／#crowdfunding クラファン導線／開催概要／審査員／News／スポンサー／#follow（X・Discord）
 about.html      コンセプト（長文の要点）／映画祭の構造／#incubation／#organizer／#contact（mailto）。#press は素材が揃うまでコメントアウト中
 submit.html     応募LP：FV（締切・応募料・形式・FilmFreeway Submitボタン）／#criteria（審査の三段階）／#awards／#categories（メインセレクション・応募料・応募本数・スケジュール。「現時点の概要」注記つき）／#jury。#rules 応募条件／#faq（＋#guide FilmFreeway手順）は確定までコメントアウト中
 guideline.html  応募規約・制作ガイドライン（01 AIの使い方〜08 主催者の判断。応募条件から参照）
