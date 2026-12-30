@@ -185,14 +185,19 @@
   "ja": "<b data-s>--</b>秒"
  },
  {
-  "id": "s1285",
+  "id": "s1298",
   "ctx": "index.html <summary>",
-  "ja": "<span class=\"entries__head\"><span class=\"entries__meta\"><span class=\"entries__label\">応募数</span><span class=\"entries__asof\">2026年12月28日時点</span></span><span class=\"entries__fig\"><span class=\"nb\"><b>43</b>作品</span><i aria-hidden=\"true\">／</i><span class=\"nb\"><b>12</b>の国・地域から</span></span></span><span class=\"entries__more\"><span class=\"entries__more-open\">国・地域の内訳を見る</span><span class=\"entries__more-close\">内訳を閉じる</span></span>"
+  "ja": "<span class=\"entries__head\"><span class=\"entries__meta\"><span class=\"entries__label\">応募数</span><span class=\"entries__asof\">2026年12月30日時点</span></span><span class=\"entries__fig\"><span class=\"nb\"><b>57</b>作品</span><i aria-hidden=\"true\">／</i><span class=\"nb\"><b>14</b>の国・地域から</span></span></span><span class=\"entries__more\"><span class=\"entries__more-open\">国・地域の内訳を見る</span><span class=\"entries__more-close\">内訳を閉じる</span></span>"
  },
  {
-  "id": "s1273",
+  "id": "s1306",
   "ctx": "index.html <li>",
-  "ja": "<span>日本</span><b>17</b>"
+  "ja": "<span>日本</span><b>22</b>"
+ },
+ {
+  "id": "s1307",
+  "ctx": "index.html <li>",
+  "ja": "<span>アメリカ</span><b>7</b>"
  },
  {
   "id": "s1274",
@@ -200,24 +205,19 @@
   "ja": "<span>台湾</span><b>5</b>"
  },
  {
-  "id": "s1275",
+  "id": "s1301",
   "ctx": "index.html <li>",
-  "ja": "<span>アメリカ</span><b>3</b>"
+  "ja": "<span>中国</span><b>4</b>"
+ },
+ {
+  "id": "s1302",
+  "ctx": "index.html <li>",
+  "ja": "<span>韓国</span><b>4</b>"
  },
  {
   "id": "s1276",
   "ctx": "index.html <li>",
   "ja": "<span>エジプト</span><b>3</b>"
- },
- {
-  "id": "s1277",
-  "ctx": "index.html <li>",
-  "ja": "<span>中国</span><b>3</b>"
- },
- {
-  "id": "s1278",
-  "ctx": "index.html <li>",
-  "ja": "<span>韓国</span><b>3</b>"
  },
  {
   "id": "s1279",
@@ -230,14 +230,14 @@
   "ja": "<span>ジョージア</span><b>2</b>"
  },
  {
+  "id": "s1303",
+  "ctx": "index.html <li>",
+  "ja": "<span>スペイン</span><b>2</b>"
+ },
+ {
   "id": "s1281",
   "ctx": "index.html <li>",
   "ja": "<span>ドイツ</span><b>2</b>"
- },
- {
-  "id": "s1282",
-  "ctx": "index.html <li>",
-  "ja": "<span>プエルトリコ</span><b>1</b>"
  },
  {
   "id": "s1283",
@@ -245,9 +245,19 @@
   "ja": "<span>イタリア</span><b>1</b>"
  },
  {
-  "id": "s1284",
+  "id": "s1304",
   "ctx": "index.html <li>",
-  "ja": "<span>スペイン</span><b>1</b>"
+  "ja": "<span>ブラジル</span><b>1</b>"
+ },
+ {
+  "id": "s1282",
+  "ctx": "index.html <li>",
+  "ja": "<span>プエルトリコ</span><b>1</b>"
+ },
+ {
+  "id": "s1305",
+  "ctx": "index.html <li>",
+  "ja": "<span>ロシア</span><b>1</b>"
  },
  {
   "id": "s0044",
@@ -4745,14 +4755,14 @@
   "ja": "応募"
  },
  {
-  "id": "s1286",
+  "id": "s1308",
   "ctx": "assets/js/data.js",
-  "ja": "12の国・地域から43作品の応募が届いています"
+  "ja": "14の国・地域から57作品の応募が届いています"
  },
  {
-  "id": "s1287",
+  "id": "s1309",
   "ctx": "assets/js/data.js",
-  "ja": "12月28日時点で12の国・地域から43作品のご応募をいただきました。ありがとうございます。応募は2027年2月28日（日）16:59 JST（日本時間）／2月27日（土）23:59 PT（太平洋時間）まで受け付けています。"
+  "ja": "12月30日時点で14の国・地域から57作品のご応募をいただきました。ありがとうございます。応募は2027年2月28日（日）16:59 JST（日本時間）／2月27日（土）23:59 PT（太平洋時間）まで受け付けています。"
  },
  {
   "id": "s1268",
