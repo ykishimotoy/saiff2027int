@@ -45,6 +45,7 @@ window.SAIFF_SUPPORTERS = {
     { no: 31, name: "五芒星", tier: "" },
     { no: 32, name: "KOBASHOW", tier: "premium" },
     { no: 33, name: "なにわか", tier: "" },
+    { no: 34, name: "ぱんだ先生のこころメンテ", tier: "premium" },
     /* 例（CAMPFIRE 開始後、支援の確定順に追記する）
     { no: 1, name: "表記名", tier: "founding" },
     { no: 2, name: "表記名", tier: "premium" },
