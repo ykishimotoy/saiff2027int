@@ -9,7 +9,7 @@
    - updated: 最終更新日（supporters.html に表示）
    ========================================================================== */
 window.SAIFF_SUPPORTERS = {
-  updated: "2026-12-31",
+  updated: "2027-01-01",
   tiers: { founding: "Founding Supporter", premium: "Premium Supporter" },
   list: [
     { no: 1, name: "", tier: "" },
@@ -46,6 +46,7 @@ window.SAIFF_SUPPORTERS = {
     { no: 32, name: "KOBASHOW", tier: "premium" },
     { no: 33, name: "なにわか", tier: "" },
     { no: 34, name: "ぱんだ先生のこころメンテ", tier: "premium" },
+    { no: 35, name: "OMNI TOKYO Founder｜新谷慎吾", tier: "premium" },
     /* 例（CAMPFIRE 開始後、支援の確定順に追記する）
     { no: 1, name: "表記名", tier: "founding" },
     { no: 2, name: "表記名", tier: "premium" },
